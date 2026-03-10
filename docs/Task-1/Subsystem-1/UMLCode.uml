@@ -1,0 +1,338 @@
+@startuml
+
+class WeblogEntry {
+    - id: String
+    - title: String
+    - link: String
+    - summary: String
+    - text: String
+    - contentType: String
+    - contentSrc: String
+    - anchor: String
+    - pubTime: Timestamp
+    - updateTime: Timestamp
+    - plugins: String
+    - allowComments: Boolean
+    - commentDays: Integer
+    - rightToLeft: Boolean
+    - pinnedToMain: Boolean
+    - status: PubStatus
+    - locale: String
+    - creatorUserName: String
+    - searchDescription: String
+    + addTag(String name): void
+    + getAddedTags(): Set<WeblogEntryTag>
+    + getRemovedTags(): Set<WeblogEntryTag>
+    + formatPubTime(String pattern): String
+    + formatUpdateTime(String pattern): String
+    + getComments(): List<WeblogEntryComment>
+    + hasWritePermissions(User user): boolean
+    + displayContent(String readMoreLink): String
+    - render(String str): String
+}
+
+WeblogEntry "1" --> "1" Weblog
+WeblogEntry "1" --> "0..1" WeblogCategory
+WeblogEntry ..> PubStatus
+WeblogEntry "1" --> "0..*" WeblogEntryTag
+WeblogEntry "1" --> "0..*" WeblogEntryAttribute
+
+class Weblog {
+    - id : String
+    - handle : String
+    - name : String
+    - tagline : String
+    - enableBloggerApi : Boolean
+    - editorPage : String
+    - bannedwordslist : String
+    - allowComments : Boolean
+    - emailComments : Boolean
+    - emailAddress : String
+    - editorTheme : String
+    - locale : String
+    - timeZone : String
+    - defaultPlugins : String
+    - visible : Boolean
+    - active : Boolean
+    - dateCreated : Date
+    - defaultAllowComments : Boolean
+    - defaultCommentDays : int
+    - moderateComments : Boolean
+    - entryDisplayCount : int
+    - lastModified : Date
+    - enableMultiLang : Boolean
+    - showAllLangs : Boolean
+    - iconPath : String
+    - about : String
+    - creator : String
+    - analyticsCode : String
+    + addCategory(WeblogCategory category): void
+    + hasUserPermission(User user, String action): boolean
+    + getRecentWeblogEntries(String cat, int length): List<WeblogEntry> 
+    
+    + getRecentWeblogEntriesByTag(String tag, int length): List<WeblogEntry> 
+    + getRecentComments(int length): List<WeblogEntryComment>
+    + getTodaysHits(): int
+    + getPopularTags(int sinceDays, int length): List<TagStat>
+}
+
+Weblog "1" --> "0..*" WeblogCategory
+Weblog "1" --> "0..*" WeblogBookmarkFolder
+Weblog "1" --> "0..*" MediaFileDirectory
+
+class TagStat{
+    - name: String
+    - count: int
+    - intensity: int
+}
+
+class WeblogEntryCommentForm {
+    - name: String
+    - url: String
+    - email: String
+    - content: String
+    - notify: boolean
+    - message: String
+    - error: boolean
+}
+
+WeblogEntryCommentForm "1" --> "1" WeblogEntryComment
+
+class WeblogBookmarkFolder {
+  - id: String
+  - name: String
+  + addBookmark(WeblogBookmark bookmark): void
+  + hasBookmarkOfName(String bookmarkName): boolean
+  + retrieveBookmarks(): List<WeblogBookmark>
+  
+}
+
+WeblogBookmarkFolder "1" --> "0..*" WeblogBookmark
+
+class WeblogBookmark {
+  - id: String
+  - name: String
+  - description: String
+  - url: String
+  - priority: Integer
+  - image: String
+  - feedUrl: String
+  + calculatePriority(): void
+}
+
+class MediaFileDirectory {
+  - id: String
+  - name: String
+  - description: String
+  - mediaFiles: Set<MediaFile>
+  - weblog: Weblog
+  + hasMediaFile(String name): boolean
+  
+}
+
+class MediaFile
+MediaFileDirectory ..> "uses" MediaFile 
+
+class WeblogCategory {
+    - id: String
+    - name: String
+    - description: String
+    - image: String
+    - position: int
+    + retrieveWeblogEntries(boolean publishedOnly): List<WeblogEntry>
+    + isInUse(): boolean
+    + calculatePosition(): void
+}
+
+WeblogCategory "1" --> "1" Weblog
+
+class WeblogEntryAttribute{
+    - name: String
+    - value: String
+}
+
+
+class WeblogEntryTag {
+    - id: String
+    - userName: String
+    - name: String
+    - time: Timestamp
+    + getUser(): User
+}
+
+
+enum PubStatus {
+    DRAFT
+    PUBLISHED
+    PENDING
+    SCHEDULED
+}
+
+enum ApprovalStatus {
+    APPROVED
+    DISAPPROVED
+    SPAM
+    PENDING
+}
+
+class WeblogEntryComment {
+    - id : String
+    - name : String
+    - email : String
+    - url : String
+    - content : String
+    - postTime : Timestamp
+    - status : ApprovalStatus
+    - notify : Boolean
+    - remoteHost : String
+    - referrer : String
+    - userAgent : String
+    - plugins : String
+    - contentType : String
+}
+
+WeblogEntryComment ..> ApprovalStatus
+WeblogEntryComment "1" --> "1" WeblogEntry
+
+class PageServlet {
+    - processReferrers : boolean
+    - excludeOwnerPages : boolean
+    - weblogPageCache : WeblogPageCache
+    - siteWideCache : SiteWideCache
+    - themeReload : Boolean
+    + init(config) : void
+    + doGet(req, resp) : void
+    + doPost(req, resp) : void
+}
+
+PageServlet --|> HttpServlet
+PageServlet "1" ..> "0..1" WeblogPageCache
+PageServlet "1" ..> "0..1" SiteWideCache
+
+class WeblogPageCache {
+    - contentCache: Cache
+    - cacheEnabled: boolean
+    + get(String key): Object
+    + put(String key, Object value): void
+    + remove(String key): void
+    + clear(): void
+    + generateKey(WeblogPageRequest pageRequest): String
+}
+
+SiteWideCache --|> CacheHandler
+class SiteWideCache {
+    - contentCache: Cache 
+    - lastUpdateTime: ExpiringCacheEntry
+    - cacheEnabled: boolean
+    + get(String key): Object
+    + put(String key, Object value): void
+    + remove(String key): void
+    + clear(): void
+    + generateKey(WeblogPageRequest pageRequest): String
+    + generateKey(WeblogFeedRequest feedRequest): String
+    + invalidate(WeblogEntry entry): void
+    + invalidate(Weblog website): void
+    + invalidate(WeblogBookmark bookmark): void
+    + invalidate(WeblogBookmarkFolder folder): void
+    + invalidate(WeblogEntryComment comment): void
+    + invalidate(WeblogCategory category): void
+    + invalidate(WeblogTemplate template): void
+}
+
+interface ThemeTemplate <<interface>>
+
+class WeblogTemplate {
+    - id : String
+    - name : String
+    - description : String
+    - template : String
+    - link: String
+    - lastModified : Date
+    - hidden: boolean
+    - navbar: boolean
+    - outputContentType: String
+    + render(model : Map) : String
+}
+
+class Theme
+WeblogTheme ..|> Theme
+class WeblogTheme
+
+WeblogTemplate ..|> ThemeTemplate
+WeblogTheme "1" --> "0..*" ThemeTemplate
+Weblog "1" --> "1" WeblogTheme
+
+class ParsedRequest {
+    + parse(HttpServletRequest req): void
+}
+class WeblogRequest {
+    - weblogHandle: String
+    - locale: String
+    - pathInfo: String
+    - weblog: Weblog
+    - localeInstance: Locale
+    + isLocale(String potentialLocale): boolean
+}
+
+WeblogRequest --|> ParsedRequest
+WeblogRequest "1" --> "0..1" Weblog
+
+class WeblogPageRequest {
+    - context : String
+    - weblogAnchor : String
+    - weblogPageName : String
+    - weblogCategoryName : String
+    - weblogDate : String
+    - tags : List<String>
+    - pageNum : int
+    - customParams : Map<String, String[]>
+    - weblogEntry : WeblogEntry
+    - weblogPage : ThemeTemplate
+    - weblogCategory : WeblogCategory
+    - websitePageHit : boolean
+    - otherPageHit : boolean
+}
+
+WeblogPageRequest --|> WeblogRequest
+WeblogPageRequest "1" --> "0..1" WeblogEntry
+WeblogPageRequest "1" --> "0..1" WeblogCategory
+WeblogPageRequest "1" --> "0..1" ThemeTemplate
+
+class CommentServlet {
+    - authenticator: CommentAuthenticator
+    - commentValidationManager: CommentValidationManager
+    - commentThrottle: GenericThrottle
+    + doGet(HttpServletRequest request, HttpServletResponse response): void
+    + doPost(HttpServletRequest request, HttpServletResponse response): void
+}
+
+CommentServlet --|> HttpServlet
+
+class PreviewServlet {
+    + doGet(HttpServletRequest request, HttpServletResponse response): void
+}
+
+PreviewServlet --|> HttpServlet
+
+class SearchServlet{
+    + doGet(HttpServletRequest request, HttpServletResponse response): void
+    
+}
+SearchServlet --|> HttpServlet
+
+class WeblogCacheWarmupJob {
+    - inputs: Map<String, Object>
+    + execute() : void
+    + warmupFeedCache(List<String> weblogs, String type, String format): void
+}
+
+WeblogCacheWarmupJob --> WeblogPageCache
+WeblogCacheWarmupJob --> SiteWideCache
+
+class AkismetCommentValidator {
+    + validate(comment) : boolean
+}
+
+AkismetCommentValidator ..> WeblogEntryComment
+
+@enduml

@@ -1,0 +1,187 @@
+@startuml
+' ==========================
+' Search & Indexing Subsystem - UML
+' ==========================
+
+' --------------------------
+' Core Interface & Implementation
+' --------------------------
+interface IndexManager {
+    +addEntryIndexOperation(entry: WeblogEntry): void
+    +addEntryReIndexOperation(entry: WeblogEntry): void
+    +removeEntryIndexOperation(entry: WeblogEntry): void
+    +rebuildWeblogIndex(weblog: Weblog): void
+    +removeWeblogIndex(weblog: Weblog): void
+    +search(term: String, weblogHandle: String, category: String, locale: String): SearchResultList
+}
+
+class LuceneIndexManager {
+    -reader: IndexReader
+    -indexDir: String
+    -rwl: ReadWriteLock
+    -inconsistentAtStartup: boolean
+    +LuceneIndexManager(roller: Weblogger)
+    +search(...): SearchResultList
+    +getSharedIndexReader(): IndexReader
+    +getAnalyzer(): Analyzer
+    +rebuildWeblogIndex(weblog: Weblog): void
+    +addEntryIndexOperation(entry: WeblogEntry): void
+    +addEntryReIndexOperation(entry: WeblogEntry): void
+    +removeEntryIndexOperation(entry: WeblogEntry): void
+    +removeWeblogIndex(weblog: Weblog): void
+    +scheduleIndexOperation(op: IndexOperation): void
+    +executeIndexOperationNow(op: IndexOperation): void
+    +convertHitsToEntryList(...): SearchResultList
+}
+
+IndexManager <|.. LuceneIndexManager : implements
+
+' --------------------------
+' Command Pattern
+' --------------------------
+abstract class IndexOperation {
+    -manager: LuceneIndexManager
+    -writer: IndexWriter
+    +IndexOperation(manager: LuceneIndexManager)
+    +run(): void
+    #doRun(): void
+    #beginWriting(): void
+    #endWriting(): void
+    #getDocument(entry: WeblogEntry): Document
+}
+
+abstract class WriteToIndexOperation
+abstract class ReadFromIndexOperation
+
+IndexOperation <|-- WriteToIndexOperation
+IndexOperation <|-- ReadFromIndexOperation
+
+' Concrete write commands
+class AddEntryOperation {
+    -data: WeblogEntry
+    -roller: Weblogger
+    +AddEntryOperation(roller: Weblogger, mgr: LuceneIndexManager, data: WeblogEntry)
+    +doRun(): void
+}
+class ReIndexEntryOperation {
+    -data: WeblogEntry
+    -roller: Weblogger
+    +ReIndexEntryOperation(roller: Weblogger, mgr: LuceneIndexManager, data: WeblogEntry)
+    +doRun(): void
+}
+class RemoveEntryOperation {
+    -data: WeblogEntry
+    -roller: Weblogger
+    +RemoveEntryOperation(roller: Weblogger, mgr: LuceneIndexManager, data: WeblogEntry)
+    +doRun(): void
+}
+class RemoveWebsiteIndexOperation {
+    -website: Weblog
+    -roller: Weblogger
+    +RemoveWebsiteIndexOperation(roller: Weblogger, mgr: LuceneIndexManager, website: Weblog)
+    +doRun(): void
+}
+class RebuildWebsiteIndexOperation {
+    -website: Weblog
+    -roller: Weblogger
+    +RebuildWebsiteIndexOperation(roller: Weblogger, mgr: LuceneIndexManager, website: Weblog)
+    +doRun(): void
+}
+
+WriteToIndexOperation <|-- AddEntryOperation
+WriteToIndexOperation <|-- ReIndexEntryOperation
+WriteToIndexOperation <|-- RemoveEntryOperation
+WriteToIndexOperation <|-- RemoveWebsiteIndexOperation
+WriteToIndexOperation <|-- RebuildWebsiteIndexOperation
+
+' Concrete read command
+class SearchOperation {
+    -searcher: IndexSearcher
+    -searchresults: TopFieldDocs
+    -term: String
+    -weblogHandle: String
+    -category: String
+    -locale: String
+    -parseError: String
+    +SearchOperation(mgr: LuceneIndexManager)
+    +doRun(): void
+    +getResults(): TopFieldDocs
+    +getResultsCount(): int
+}
+
+ReadFromIndexOperation <|-- SearchOperation
+
+' --------------------------
+' Domain Entities
+' --------------------------
+class WeblogEntry <<Serializable>> {
+    -id: String
+    -title: String
+    -text: String
+    -summary: String
+    -searchDescription: String
+    -pubTime: Timestamp
+    -updateTime: Timestamp
+    -status: PubStatus
+    -locale: String
+    -anchor: String
+    -website: Weblog
+    -category: WeblogCategory
+    -tagSet: Set
+    +getTitle()
+    +getText()
+    +getPubTime()
+    +getStatus()
+}
+
+class Weblog <<POJO>> <<Serializable>> {
+    -id: String
+    -handle: String
+    -locale: String
+    -visible: Boolean
+    -active: Boolean
+    +getId()
+    +getHandle()
+    +getLocale()
+    +getVisible()
+    +getActive()
+}
+
+class SearchResultList {
+    - results: List
+    - limit: int
+    - offset: int
+    - categories: Set
+    +getResults(): List
+    +getLimit(): int
+    +getOffset(): int
+    +getCategories(): Set
+}
+
+class WeblogEntryWrapper
+
+' --------------------------
+' Relationships with Multiplicities & Names
+' --------------------------
+LuceneIndexManager "1" ..> "*" IndexOperation : manages
+LuceneIndexManager "1" ..> "*" WeblogEntry : indexes
+LuceneIndexManager "1" ..> "*" Weblog : indexes
+
+IndexOperation "1" ..> "1" WeblogEntry : operatesOn
+IndexOperation "0..1" ..> "1" Weblog : operatesWithin
+
+AddEntryOperation "1" ..> "1" WeblogEntry : adds
+ReIndexEntryOperation "1" ..> "1" WeblogEntry : reindexes
+RemoveEntryOperation "1" ..> "1" WeblogEntry : removes
+RemoveWebsiteIndexOperation "1" ..> "1" Weblog : removesIndexOf
+RebuildWebsiteIndexOperation "1" ..> "1" Weblog : rebuildsIndexOf
+RebuildWebsiteIndexOperation "0..*" ..> "1" WeblogEntry : includes
+
+SearchOperation "1" ..> "*" WeblogEntry : searches
+SearchOperation "1" ..> "1" SearchResultList : returns
+
+WeblogEntry "1" o-- "1" Weblog : belongsTo
+SearchResultList "1" o-- "*" WeblogEntryWrapper : contains
+WeblogEntryWrapper "1" *-- "1" WeblogEntry : wraps
+
+@enduml

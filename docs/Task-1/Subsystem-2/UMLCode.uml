@@ -1,0 +1,396 @@
+@startuml
+left to right direction
+skinparam classAttributeIconSize 10
+skinparam shadowing false
+skinparam linetype polyline
+
+' =====================
+' CORE DOMAIN (Accounts / Roles / Weblog target)
+' =====================
+
+class User <<Serializable>> {
+  - serialVersionUID: long {static final}
+  - id: String
+  - userName: String
+  - password: String
+  - openIdUrl: String
+  - screenName: String
+  - fullName: String
+  - emailAddress: String
+  - dateCreated: Date
+  - locale: String
+  - timeZone: String
+  - enabled: Boolean
+  - activationCode: String
+
+  + User()
+  + User(id: String, userName: String, password: String, fullName: String, emailAddress: String,
+         locale: String, timeZone: String, dateCreated: Date, isEnabled: Boolean)
+
+  + getId(): String
+  + setId(id: String): void
+  + getUserName(): String
+  + setUserName(userName: String): void
+  + getPassword(): String
+  + setPassword(password: String): void
+  + resetPassword(newPassword: String): void
+  + getOpenIdUrl(): String
+  + setOpenIdUrl(openIdUrl: String): void
+  + getScreenName(): String
+  + setScreenName(screenName: String): void
+  + getFullName(): String
+  + setFullName(fullName: String): void
+  + getEmailAddress(): String
+  + setEmailAddress(emailAddress: String): void
+  + getDateCreated(): Date
+  + setDateCreated(date: Date): void
+  + getLocale(): String
+  + setLocale(locale: String): void
+  + getTimeZone(): String
+  + setTimeZone(timeZone: String): void
+  + getEnabled(): Boolean
+  + setEnabled(enabled: Boolean): void
+  + getActivationCode(): String
+  + setActivationCode(activationCode: String): void
+
+  + hasGlobalPermission(action: String): boolean
+  + hasGlobalPermissions(actions: List<String>): boolean
+  + toString(): String
+  + equals(other: Object): boolean
+}
+
+class UserRole <<Serializable>> {
+  + serialVersionUID: long {static final}
+  - id: String
+  - userName: String
+  - role: String
+
+  + UserRole()
+  + UserRole(username: String, role: String)
+
+  + getId(): String
+  + setId(id: String): void
+  + getUserName(): String
+  + setUserName(userName: String): void
+  + getRole(): String
+  + setRole(role: String): void
+
+  + toString(): String
+  + equals(other: Object): boolean
+  + hashCode(): int
+}
+
+class Weblog <<Serializable>> {
+  + serialVersionUID: long {static final}
+  - id: String
+  - handle: String
+  - name: String
+  - locale: String
+  - timeZone: String
+  - visible: Boolean
+  - active: Boolean
+  - dateCreated: Date
+  - lastModified: Date
+  - creatorUserName: String
+
+  + Weblog()
+  + Weblog(handle: String, creator: String, name: String, desc: String, email: String,
+           editorTheme: String, locale: String, timeZone: String)
+
+  + getCreator(): User
+  + getCreatorUserName(): String
+  + setCreatorUserName(userName: String): void
+
+  + hasUserPermission(user: User, action: String): boolean
+  + hasUserPermissions(user: User, actions: List<String>): boolean
+}
+
+' =====================
+' PERMISSIONS (Owner/Editor/Drafter via actions)
+' =====================
+
+abstract class RollerPermission {
+  - log: Log {static}
+  + RollerPermission(name: String)
+  + setActions(actions: String): void {abstract}
+  + getActions(): String {abstract}
+  + getActionsAsList(): List<String>
+  + setActionsAsList(actionsList: List<String>): void
+  + hasAction(action: String): boolean
+  + hasActions(actionsToCheck: List<String>): boolean
+  + addActions(perm: ObjectPermission): void
+  + addActions(newActions: List<String>): void
+  + removeActions(actionsToRemove: List<String>): void
+  + isEmpty(): boolean
+}
+
+abstract class ObjectPermission {
+  # id: String
+  # userName: String
+  # objectType: String
+  # objectId: String
+  # pending: boolean
+  # dateCreated: Date
+  # actions: String
+
+  + ObjectPermission()
+  + ObjectPermission(name: String)
+  + getId(): String
+  + setId(id: String): void
+  + setActions(actions: String): void
+  + getActions(): String
+  + getUserName(): String
+  + setUserName(username: String): void
+  + getObjectId(): String
+  + setObjectId(objectId: String): void
+  + getDateCreated(): Date
+  + setDateCreated(dateCreated: Date): void
+  + isPending(): boolean
+  + setPending(pending: boolean): void
+}
+
+class WeblogPermission <<Serializable>> {
+  + EDIT_DRAFT: String {static final}
+  + POST: String {static final}
+  + ADMIN: String {static final}
+  + ALL_ACTIONS: List<String> {static final}
+
+  + WeblogPermission()
+  + WeblogPermission(weblog: Weblog, user: User, actions: String)
+  + WeblogPermission(weblog: Weblog, user: User, actions: List<String>)
+  + WeblogPermission(weblog: Weblog, actions: List<String>)
+
+  + getWeblog(): Weblog
+  + getUser(): User
+  + implies(perm: java.security.Permission): boolean
+  + toString(): String
+  + equals(other: Object): boolean
+  + hashCode(): int
+}
+
+class GlobalPermission {
+  # actions: String
+  + LOGIN: String {static final}
+  + WEBLOG: String {static final}
+  + ADMIN: String {static final}
+
+  + GlobalPermission(user: User)
+  + GlobalPermission(actions: List<String>)
+  + GlobalPermission(user: User, actions: List<String>)
+
+  + implies(perm: java.security.Permission): boolean
+  - actionImplies(action1: String, action2: String): boolean
+  + setActions(actions: String): void
+  + getActions(): String
+  + toString(): String
+  + equals(other: Object): boolean
+  + hashCode(): int
+}
+
+' =====================
+' SERVICE (User/Role/Permission management)
+' =====================
+
+interface UserManager {
+  + addUser(newUser: User): void
+  + saveUser(user: User): void
+  + removeUser(user: User): void
+  + getUserCount(): long
+  + getUserByActivationCode(activationCode: String): User
+
+  + getUser(id: String): User
+  + getUserByUserName(userName: String): User
+  + getUserByUserName(userName: String, enabled: Boolean): User
+  + getUserByOpenIdUrl(openIdUrl: String): User
+  + getUsers(enabled: Boolean, startDate: Date, endDate: Date, offset: int, length: int): List<User>
+  + getUsersStartingWith(startsWith: String, enabled: Boolean, offset: int, length: int): List<User>
+  + getUserNameLetterMap(): Map<String, Long>
+  + getUsersByLetter(letter: char, offset: int, length: int): List<User>
+
+  + checkPermission(perm: RollerPermission, user: User): boolean
+
+  + grantWeblogPermission(weblog: Weblog, user: User, actions: List<String>): void
+  + grantWeblogPermissionPending(weblog: Weblog, user: User, actions: List<String>): void
+  + confirmWeblogPermission(weblog: Weblog, user: User): void
+  + declineWeblogPermission(weblog: Weblog, user: User): void
+  + revokeWeblogPermission(weblog: Weblog, user: User, actions: List<String>): void
+
+  + getWeblogPermissions(user: User): List<WeblogPermission>
+  + getPendingWeblogPermissions(user: User): List<WeblogPermission>
+  + getWeblogPermissions(weblog: Weblog): List<WeblogPermission>
+  + getPendingWeblogPermissions(weblog: Weblog): List<WeblogPermission>
+  + getWeblogPermissionsIncludingPending(weblog: Weblog): List<WeblogPermission>
+  + getWeblogPermission(weblog: Weblog, user: User): WeblogPermission
+  + getWeblogPermissionIncludingPending(weblog: Weblog, user: User): WeblogPermission
+
+  + grantRole(roleName: String, user: User): void
+  + revokeRole(roleName: String, user: User): void
+  + hasRole(roleName: String, user: User): boolean
+  + getRoles(user: User): List<String>
+
+  + release(): void
+}
+
+class JPAUserManagerImpl {
+  - log: Log {static final}
+  - strategy: JPAPersistenceStrategy {final}
+  - userNameToIdMap: Map<String, String> {final}
+
+  # JPAUserManagerImpl(strat: JPAPersistenceStrategy)
+  + release(): void
+  + saveUser(user: User): void
+  + removeUser(user: User): void
+  + addUser(newUser: User): void
+  + getUser(id: String): User
+  + checkPermission(perm: RollerPermission, user: User): boolean
+  + grantRole(roleName: String, user: User): void
+  + revokeRole(roleName: String, user: User): void
+}
+
+class JPAPersistenceStrategy <<Singleton>> {
+  - logger: Log {static final}
+  - threadLocalEntityManager: ThreadLocal<EntityManager> {final}
+  - emf: EntityManagerFactory
+
+  # JPAPersistenceStrategy(dbProvider: DatabaseProvider)
+
+  + store(obj: Object): Object
+  + remove(po: Object): void
+  + load(clazz: Class<?>, id: String): Object
+  + flush(): void
+  + release(): void
+}
+
+' =====================
+' ADMIN CONTROLS / UI ACTIONS
+' =====================
+
+class CreateUserBean {
+  - id: String
+  - userName: String
+  - password: String
+  - screenName: String
+  - fullName: String
+  - emailAddress: String
+  - locale: String
+  - timeZone: String
+  - openIdUrl: String
+  - enabled: Boolean
+  - activationCode: String
+  - administrator: boolean
+  - list: List<String>
+
+  + copyTo(dataHolder: User): void
+  + copyFrom(dataHolder: User): void
+}
+
+class UserAdmin {
+  - bean: CreateUserBean
+  - authMethod: AuthMethod
+
+  + requiredGlobalPermissionActions(): List<String>
+  + execute(): String
+  + edit(): String
+}
+
+class UIAction
+
+class UserEdit {
+  - log: Log {static}
+  - bean: CreateUserBean
+  - user: User
+  - authMethod: AuthMethod
+
+  + myPrepare(): void
+  + execute(): String
+  + firstSave(): String
+  + save(): String
+  + getPermissions(): List<WeblogPermission>
+}
+
+enum AuthMethod {
+  ROLLERDB
+  LDAP
+  OPENID
+  DB_OPENID
+  CMA
+  --
+  - propertyName: String
+  + getPropertyName(): String
+  + getAuthMethod(propertyName: String): AuthMethod {static}
+}
+
+' =====================
+' BUSINESS ACCESS / CONFIG (needed by admin + permission resolution)
+' =====================
+
+class WebloggerFactory <<final>> {
+  - webloggerProvider: WebloggerProvider {static}
+  + isBootstrapped(): boolean {static}
+  + getWeblogger(): Weblogger {static}
+  + bootstrap(): void {static}
+  + bootstrap(provider: WebloggerProvider): void {static}
+}
+
+interface Weblogger {
+  + getUserManager(): UserManager
+}
+
+interface WebloggerProvider {
+  + getWeblogger(): Weblogger
+}
+
+class WebloggerConfig {
+  + getProperty(key: String): String {static}
+}
+
+class WebloggerStartup {
+  + isPrepared(): boolean {static}
+}
+
+class Reflection {
+  + newInstance(className: String): Object {static}
+}
+
+' =====================
+' INHERITANCE / IMPLEMENTATION
+' =====================
+
+ObjectPermission --|> RollerPermission : extends
+WeblogPermission --|> ObjectPermission : extends
+GlobalPermission --|> RollerPermission : extends
+UserEdit --|> UIAction : extends
+JPAUserManagerImpl ..|> UserManager : implements
+
+' =====================
+' ASSOCIATIONS (NAMED + MULTIPLICITY)
+' =====================
+
+User "1" o-- "0..*" UserRole : hasRoles
+
+User "1" <-- "0..*" WeblogPermission : grantedTo
+Weblog "1" <-- "0..*" WeblogPermission : appliesTo
+
+UserEdit "1" o-- "1" CreateUserBean : usesBean
+UserAdmin "1" o-- "1" CreateUserBean : usesBean
+
+UserEdit --> UserManager : calls
+UserAdmin --> UserManager : calls
+
+JPAUserManagerImpl "1" --> "1" JPAPersistenceStrategy : persistsVia
+
+WebloggerFactory --> WebloggerProvider : usesProvider
+WebloggerFactory --> Weblogger : provides
+Weblogger --> UserManager : exposes
+
+WebloggerFactory ..> WebloggerStartup : checksPrepared
+WebloggerFactory ..> WebloggerConfig : readsConfig
+WebloggerFactory ..> Reflection : instantiatesProvider
+
+WeblogPermission ..> WebloggerFactory : resolvesEntities
+UserEdit ..> WebloggerFactory : getsUserManager
+
+UserEdit ..> AuthMethod : readsAuthMode
+UserAdmin ..> AuthMethod : readsAuthMode
+
+@enduml

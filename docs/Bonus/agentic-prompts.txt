@@ -1,0 +1,38 @@
+
+Prompt-1 
+Now You want to work as agent
+I need help analyzing and refactoring the Weblog and Content Subsystem from a blogging platform.
+
+What it does:
+
+Manages blogs, entries, and comments
+Handles rendering and content fetching
+Context:
+
+Java-based, older codebase without modern frameworks
+Loosely layered architecture, no clear design patterns
+I suspect God Class, Long Method, Feature Envy, and tight coupling issues
+What I need:
+
+Identify all design smells (independently verify what I suspect + find others)
+Then provide refactored code that follows SOLID principles and compiles
+Constraints: Maintain functionality, no new frameworks, must be testable
+
+Here's the code:
+
+search for these in the app code
+Weblog and Content Subsystem: This manages the creation of blogs, entries, and comments. It includes the rendering engine and content fetching.
+User and Role Management Subsystem: Handles user registration, permissions (Owner, Editor, Drafter), and administrative controls.
+Search and Indexing Subsystem: Centered around the Lucene-based search functionality that allows users to comb through blog content.
+
+
+
+
+Prompt-2
+hanks for the analysis. Now please refactor this code to eliminate those design smells.
+
+Provide:
+- Complete, compilable Java code
+- All necessary classes
+- Brief comments on major changes
+- Ensure separation of concerns for blogs, entries, comments, rendering, and content fetching

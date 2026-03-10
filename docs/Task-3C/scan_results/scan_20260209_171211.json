@@ -1,0 +1,4803 @@
+{
+  "scan_number": 1,
+  "timestamp": "20260209_171211",
+  "scan_mode": "FULL (first-run baseline)",
+  "total_files_in_repo": 506,
+  "total_files_scanned": 506,
+  "files": [
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\RollerException.java",
+      "relative_path": "RollerException.java",
+      "num_lines": 141,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\util\\DateUtil.java",
+      "relative_path": "util\\DateUtil.java",
+      "num_lines": 571,
+      "num_methods": 60,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\util\\ISO8601DateParser.java",
+      "relative_path": "util\\ISO8601DateParser.java",
+      "num_lines": 125,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\util\\PropertyExpander.java",
+      "relative_path": "util\\PropertyExpander.java",
+      "num_lines": 98,
+      "num_methods": 5,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\util\\RegexUtil.java",
+      "relative_path": "util\\RegexUtil.java",
+      "num_lines": 117,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\util\\RollerConstants.java",
+      "relative_path": "util\\RollerConstants.java",
+      "num_lines": 47,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\util\\UUIDGenerator.java",
+      "relative_path": "util\\UUIDGenerator.java",
+      "num_lines": 41,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\WebloggerException.java",
+      "relative_path": "weblogger\\WebloggerException.java",
+      "num_lines": 66,
+      "num_methods": 5,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\AbstractURLStrategy.java",
+      "relative_path": "weblogger\\business\\AbstractURLStrategy.java",
+      "num_lines": 239,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\BookmarkManager.java",
+      "relative_path": "weblogger\\business\\BookmarkManager.java",
+      "num_lines": 156,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\BootstrapException.java",
+      "relative_path": "weblogger\\business\\BootstrapException.java",
+      "num_lines": 38,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\DatabaseProvider.java",
+      "relative_path": "weblogger\\business\\DatabaseProvider.java",
+      "num_lines": 218,
+      "num_methods": 24,
+      "num_classes": 4,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\FileContentManager.java",
+      "relative_path": "weblogger\\business\\FileContentManager.java",
+      "num_lines": 116,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\FileContentManagerImpl.java",
+      "relative_path": "weblogger\\business\\FileContentManagerImpl.java",
+      "num_lines": 425,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\FileIOException.java",
+      "relative_path": "weblogger\\business\\FileIOException.java",
+      "num_lines": 43,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\FileNotFoundException.java",
+      "relative_path": "weblogger\\business\\FileNotFoundException.java",
+      "num_lines": 42,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\FilePathException.java",
+      "relative_path": "weblogger\\business\\FilePathException.java",
+      "num_lines": 43,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\GuiceWebloggerProvider.java",
+      "relative_path": "weblogger\\business\\GuiceWebloggerProvider.java",
+      "num_lines": 91,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\HitCountQueue.java",
+      "relative_path": "weblogger\\business\\HitCountQueue.java",
+      "num_lines": 127,
+      "num_methods": 11,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\InitializationException.java",
+      "relative_path": "weblogger\\business\\InitializationException.java",
+      "num_lines": 38,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\MailProvider.java",
+      "relative_path": "weblogger\\business\\MailProvider.java",
+      "num_lines": 140,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\MediaFileManager.java",
+      "relative_path": "weblogger\\business\\MediaFileManager.java",
+      "num_lines": 194,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\MultiWeblogURLStrategy.java",
+      "relative_path": "weblogger\\business\\MultiWeblogURLStrategy.java",
+      "num_lines": 476,
+      "num_methods": 23,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\OAuthManager.java",
+      "relative_path": "weblogger\\business\\OAuthManager.java",
+      "num_lines": 113,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\PreviewURLStrategy.java",
+      "relative_path": "weblogger\\business\\PreviewURLStrategy.java",
+      "num_lines": 282,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\PropertiesManager.java",
+      "relative_path": "weblogger\\business\\PropertiesManager.java",
+      "num_lines": 69,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\TestTask.java",
+      "relative_path": "weblogger\\business\\TestTask.java",
+      "num_lines": 63,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\URLStrategy.java",
+      "relative_path": "weblogger\\business\\URLStrategy.java",
+      "num_lines": 249,
+      "num_methods": 2,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\UserManager.java",
+      "relative_path": "weblogger\\business\\UserManager.java",
+      "num_lines": 330,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\WeblogEntryManager.java",
+      "relative_path": "weblogger\\business\\WeblogEntryManager.java",
+      "num_lines": 402,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\Weblogger.java",
+      "relative_path": "weblogger\\business\\Weblogger.java",
+      "num_lines": 186,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\WebloggerFactory.java",
+      "relative_path": "weblogger\\business\\WebloggerFactory.java",
+      "num_lines": 145,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\WebloggerImpl.java",
+      "relative_path": "weblogger\\business\\WebloggerImpl.java",
+      "num_lines": 464,
+      "num_methods": 52,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\WebloggerProvider.java",
+      "relative_path": "weblogger\\business\\WebloggerProvider.java",
+      "num_lines": 39,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\WeblogManager.java",
+      "relative_path": "weblogger\\business\\WeblogManager.java",
+      "num_lines": 204,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\AuthMethod.java",
+      "relative_path": "weblogger\\config\\AuthMethod.java",
+      "num_lines": 48,
+      "num_methods": 4,
+      "num_classes": 0,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\PingConfig.java",
+      "relative_path": "weblogger\\config\\PingConfig.java",
+      "num_lines": 329,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\WebloggerConfig.java",
+      "relative_path": "weblogger\\config\\WebloggerConfig.java",
+      "num_lines": 291,
+      "num_methods": 19,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\WebloggerRuntimeConfig.java",
+      "relative_path": "weblogger\\config\\WebloggerRuntimeConfig.java",
+      "num_lines": 239,
+      "num_methods": 18,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\AutoPing.java",
+      "relative_path": "weblogger\\pojos\\AutoPing.java",
+      "num_lines": 150,
+      "num_methods": 16,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\CommentSearchCriteria.java",
+      "relative_path": "weblogger\\pojos\\CommentSearchCriteria.java",
+      "num_lines": 117,
+      "num_methods": 28,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\CustomTemplateRendition.java",
+      "relative_path": "weblogger\\pojos\\CustomTemplateRendition.java",
+      "num_lines": 129,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\EntryContent.java",
+      "relative_path": "weblogger\\pojos\\EntryContent.java",
+      "num_lines": 39,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\FileContent.java",
+      "relative_path": "weblogger\\pojos\\FileContent.java",
+      "num_lines": 80,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\GlobalPermission.java",
+      "relative_path": "weblogger\\pojos\\GlobalPermission.java",
+      "num_lines": 98,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\GlobalPermissionEvaluator.java",
+      "relative_path": "weblogger\\pojos\\GlobalPermissionEvaluator.java",
+      "num_lines": 40,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\MediaFile.java",
+      "relative_path": "weblogger\\pojos\\MediaFile.java",
+      "num_lines": 538,
+      "num_methods": 84,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\MediaFileComparator.java",
+      "relative_path": "weblogger\\pojos\\MediaFileComparator.java",
+      "num_lines": 61,
+      "num_methods": 4,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\MediaFileDirectory.java",
+      "relative_path": "weblogger\\pojos\\MediaFileDirectory.java",
+      "num_lines": 181,
+      "num_methods": 19,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\MediaFileDirectoryComparator.java",
+      "relative_path": "weblogger\\pojos\\MediaFileDirectoryComparator.java",
+      "num_lines": 58,
+      "num_methods": 4,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\MediaFileFilter.java",
+      "relative_path": "weblogger\\pojos\\MediaFileFilter.java",
+      "num_lines": 138,
+      "num_methods": 19,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\MediaFileTag.java",
+      "relative_path": "weblogger\\pojos\\MediaFileTag.java",
+      "num_lines": 99,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\MediaFileType.java",
+      "relative_path": "weblogger\\pojos\\MediaFileType.java",
+      "num_lines": 60,
+      "num_methods": 4,
+      "num_classes": 0,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\OAuthAccessorRecord.java",
+      "relative_path": "weblogger\\pojos\\OAuthAccessorRecord.java",
+      "num_lines": 186,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\OAuthConsumerRecord.java",
+      "relative_path": "weblogger\\pojos\\OAuthConsumerRecord.java",
+      "num_lines": 111,
+      "num_methods": 14,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\ObjectPermission.java",
+      "relative_path": "weblogger\\pojos\\ObjectPermission.java",
+      "num_lines": 84,
+      "num_methods": 22,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\PingQueueEntry.java",
+      "relative_path": "weblogger\\pojos\\PingQueueEntry.java",
+      "num_lines": 207,
+      "num_methods": 23,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\PingTarget.java",
+      "relative_path": "weblogger\\pojos\\PingTarget.java",
+      "num_lines": 237,
+      "num_methods": 28,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\PublicationMetadata.java",
+      "relative_path": "weblogger\\pojos\\PublicationMetadata.java",
+      "num_lines": 38,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\Resource.java",
+      "relative_path": "weblogger\\pojos\\Resource.java",
+      "num_lines": 72,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\RollerPermission.java",
+      "relative_path": "weblogger\\pojos\\RollerPermission.java",
+      "num_lines": 112,
+      "num_methods": 13,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\RuntimeConfigProperty.java",
+      "relative_path": "weblogger\\pojos\\RuntimeConfigProperty.java",
+      "num_lines": 111,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\StatCount.java",
+      "relative_path": "weblogger\\pojos\\StatCount.java",
+      "num_lines": 137,
+      "num_methods": 23,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\StatCountCountComparator.java",
+      "relative_path": "weblogger\\pojos\\StatCountCountComparator.java",
+      "num_lines": 59,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\StaticTemplate.java",
+      "relative_path": "weblogger\\pojos\\StaticTemplate.java",
+      "num_lines": 108,
+      "num_methods": 19,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\StaticThemeTemplate.java",
+      "relative_path": "weblogger\\pojos\\StaticThemeTemplate.java",
+      "num_lines": 172,
+      "num_methods": 39,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\TagStat.java",
+      "relative_path": "weblogger\\pojos\\TagStat.java",
+      "num_lines": 75,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\TagStatComparator.java",
+      "relative_path": "weblogger\\pojos\\TagStatComparator.java",
+      "num_lines": 48,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\TagStatCountComparator.java",
+      "relative_path": "weblogger\\pojos\\TagStatCountComparator.java",
+      "num_lines": 61,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\TaskLock.java",
+      "relative_path": "weblogger\\pojos\\TaskLock.java",
+      "num_lines": 173,
+      "num_methods": 25,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\Template.java",
+      "relative_path": "weblogger\\pojos\\Template.java",
+      "num_lines": 70,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\TemplateRendition.java",
+      "relative_path": "weblogger\\pojos\\TemplateRendition.java",
+      "num_lines": 54,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\Theme.java",
+      "relative_path": "weblogger\\pojos\\Theme.java",
+      "num_lines": 108,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\ThemeResource.java",
+      "relative_path": "weblogger\\pojos\\ThemeResource.java",
+      "num_lines": 34,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\ThemeTemplate.java",
+      "relative_path": "weblogger\\pojos\\ThemeTemplate.java",
+      "num_lines": 73,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\User.java",
+      "relative_path": "weblogger\\pojos\\User.java",
+      "num_lines": 278,
+      "num_methods": 46,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\UserRole.java",
+      "relative_path": "weblogger\\pojos\\UserRole.java",
+      "num_lines": 109,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\Weblog.java",
+      "relative_path": "weblogger\\pojos\\Weblog.java",
+      "num_lines": 926,
+      "num_methods": 135,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogBookmark.java",
+      "relative_path": "weblogger\\pojos\\WeblogBookmark.java",
+      "num_lines": 210,
+      "num_methods": 34,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogBookmarkFolder.java",
+      "relative_path": "weblogger\\pojos\\WeblogBookmarkFolder.java",
+      "num_lines": 192,
+      "num_methods": 24,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogCategory.java",
+      "relative_path": "weblogger\\pojos\\WeblogCategory.java",
+      "num_lines": 215,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogEntry.java",
+      "relative_path": "weblogger\\pojos\\WeblogEntry.java",
+      "num_lines": 1061,
+      "num_methods": 125,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogEntryAttribute.java",
+      "relative_path": "weblogger\\pojos\\WeblogEntryAttribute.java",
+      "num_lines": 119,
+      "num_methods": 18,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogEntryComment.java",
+      "relative_path": "weblogger\\pojos\\WeblogEntryComment.java",
+      "num_lines": 346,
+      "num_methods": 53,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogEntrySearchCriteria.java",
+      "relative_path": "weblogger\\pojos\\WeblogEntrySearchCriteria.java",
+      "num_lines": 163,
+      "num_methods": 42,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogEntryTag.java",
+      "relative_path": "weblogger\\pojos\\WeblogEntryTag.java",
+      "num_lines": 174,
+      "num_methods": 27,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogEntryTagAggregate.java",
+      "relative_path": "weblogger\\pojos\\WeblogEntryTagAggregate.java",
+      "num_lines": 144,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogEntryTagComparator.java",
+      "relative_path": "weblogger\\pojos\\WeblogEntryTagComparator.java",
+      "num_lines": 48,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogEntryWrapperComparator.java",
+      "relative_path": "weblogger\\pojos\\WeblogEntryWrapperComparator.java",
+      "num_lines": 52,
+      "num_methods": 2,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogHitCount.java",
+      "relative_path": "weblogger\\pojos\\WeblogHitCount.java",
+      "num_lines": 101,
+      "num_methods": 14,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogPermission.java",
+      "relative_path": "weblogger\\pojos\\WeblogPermission.java",
+      "num_lines": 147,
+      "num_methods": 15,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogTemplate.java",
+      "relative_path": "weblogger\\pojos\\WeblogTemplate.java",
+      "num_lines": 248,
+      "num_methods": 46,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\WeblogTheme.java",
+      "relative_path": "weblogger\\pojos\\WeblogTheme.java",
+      "num_lines": 48,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\Bannedwordslist.java",
+      "relative_path": "weblogger\\util\\Bannedwordslist.java",
+      "num_lines": 453,
+      "num_methods": 25,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\BannedwordslistChecker.java",
+      "relative_path": "weblogger\\util\\BannedwordslistChecker.java",
+      "num_lines": 105,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\GenericThrottle.java",
+      "relative_path": "weblogger\\util\\GenericThrottle.java",
+      "num_lines": 172,
+      "num_methods": 10,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\HTMLSanitizer.java",
+      "relative_path": "weblogger\\util\\HTMLSanitizer.java",
+      "num_lines": 527,
+      "num_methods": 34,
+      "num_classes": 2,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\I18nMessages.java",
+      "relative_path": "weblogger\\util\\I18nMessages.java",
+      "num_lines": 234,
+      "num_methods": 16,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\I18nUtils.java",
+      "relative_path": "weblogger\\util\\I18nUtils.java",
+      "num_lines": 63,
+      "num_methods": 2,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\IPBanList.java",
+      "relative_path": "weblogger\\util\\IPBanList.java",
+      "num_lines": 198,
+      "num_methods": 17,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\LinkbackExtractor.java",
+      "relative_path": "weblogger\\util\\LinkbackExtractor.java",
+      "num_lines": 394,
+      "num_methods": 31,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\LRUCache2.java",
+      "relative_path": "weblogger\\util\\LRUCache2.java",
+      "num_lines": 171,
+      "num_methods": 24,
+      "num_classes": 5,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\MailUtil.java",
+      "relative_path": "weblogger\\util\\MailUtil.java",
+      "num_lines": 704,
+      "num_methods": 15,
+      "num_classes": 3,
+      "potential_issues": [
+        "Large file (>500 lines)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\MediacastException.java",
+      "relative_path": "weblogger\\util\\MediacastException.java",
+      "num_lines": 63,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\MediacastResource.java",
+      "relative_path": "weblogger\\util\\MediacastResource.java",
+      "num_lines": 79,
+      "num_methods": 12,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\MediacastUtil.java",
+      "relative_path": "weblogger\\util\\MediacastUtil.java",
+      "num_lines": 89,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\PasswordUtility.java",
+      "relative_path": "weblogger\\util\\PasswordUtility.java",
+      "num_lines": 298,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\Reflection.java",
+      "relative_path": "weblogger\\util\\Reflection.java",
+      "num_lines": 80,
+      "num_methods": 7,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\RollerMessages.java",
+      "relative_path": "weblogger\\util\\RollerMessages.java",
+      "num_lines": 117,
+      "num_methods": 23,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\StandaloneWebappClassLoader.java",
+      "relative_path": "weblogger\\util\\StandaloneWebappClassLoader.java",
+      "num_lines": 76,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\Trackback.java",
+      "relative_path": "weblogger\\util\\Trackback.java",
+      "num_lines": 202,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\TrackbackNotAllowedException.java",
+      "relative_path": "weblogger\\util\\TrackbackNotAllowedException.java",
+      "num_lines": 35,
+      "num_methods": 2,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\URLUtilities.java",
+      "relative_path": "weblogger\\util\\URLUtilities.java",
+      "num_lines": 119,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\Utilities.java",
+      "relative_path": "weblogger\\util\\Utilities.java",
+      "num_lines": 1066,
+      "num_methods": 67,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\WSSEUtilities.java",
+      "relative_path": "weblogger\\util\\WSSEUtilities.java",
+      "num_lines": 84,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\atomprotocol\\EntryCollection.java",
+      "relative_path": "weblogger\\webservices\\atomprotocol\\EntryCollection.java",
+      "num_lines": 474,
+      "num_methods": 15,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\atomprotocol\\MediaCollection.java",
+      "relative_path": "weblogger\\webservices\\atomprotocol\\MediaCollection.java",
+      "num_lines": 610,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\atomprotocol\\RollerAtomHandler.java",
+      "relative_path": "weblogger\\webservices\\atomprotocol\\RollerAtomHandler.java",
+      "num_lines": 533,
+      "num_methods": 32,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\atomprotocol\\RollerAtomHandlerFactory.java",
+      "relative_path": "weblogger\\webservices\\atomprotocol\\RollerAtomHandlerFactory.java",
+      "num_lines": 42,
+      "num_methods": 2,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\atomprotocol\\RollerAtomService.java",
+      "relative_path": "weblogger\\webservices\\atomprotocol\\RollerAtomService.java",
+      "num_lines": 158,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\oauth\\AccessTokenServlet.java",
+      "relative_path": "weblogger\\webservices\\oauth\\AccessTokenServlet.java",
+      "num_lines": 100,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\oauth\\AuthorizationServlet.java",
+      "relative_path": "weblogger\\webservices\\oauth\\AuthorizationServlet.java",
+      "num_lines": 168,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\oauth\\RequestTokenServlet.java",
+      "relative_path": "weblogger\\webservices\\oauth\\RequestTokenServlet.java",
+      "num_lines": 111,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\opensearch\\OpenSearchServlet.java",
+      "relative_path": "weblogger\\webservices\\opensearch\\OpenSearchServlet.java",
+      "num_lines": 122,
+      "num_methods": 2,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\tagdata\\TagDataServlet.java",
+      "relative_path": "weblogger\\webservices\\tagdata\\TagDataServlet.java",
+      "num_lines": 210,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\xmlrpc\\BaseAPIHandler.java",
+      "relative_path": "weblogger\\webservices\\xmlrpc\\BaseAPIHandler.java",
+      "num_lines": 203,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\xmlrpc\\BloggerAPIHandler.java",
+      "relative_path": "weblogger\\webservices\\xmlrpc\\BloggerAPIHandler.java",
+      "num_lines": 501,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\webservices\\xmlrpc\\MetaWeblogAPIHandler.java",
+      "relative_path": "weblogger\\webservices\\xmlrpc\\MetaWeblogAPIHandler.java",
+      "num_lines": 512,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\Cache.java",
+      "relative_path": "weblogger\\util\\cache\\Cache.java",
+      "num_lines": 65,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\CachedContent.java",
+      "relative_path": "weblogger\\util\\cache\\CachedContent.java",
+      "num_lines": 130,
+      "num_methods": 14,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\CacheFactory.java",
+      "relative_path": "weblogger\\util\\cache\\CacheFactory.java",
+      "num_lines": 36,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\CacheHandler.java",
+      "relative_path": "weblogger\\util\\cache\\CacheHandler.java",
+      "num_lines": 59,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\CacheManager.java",
+      "relative_path": "weblogger\\util\\cache\\CacheManager.java",
+      "num_lines": 315,
+      "num_methods": 21,
+      "num_classes": 3,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\ExpiringCacheEntry.java",
+      "relative_path": "weblogger\\util\\cache\\ExpiringCacheEntry.java",
+      "num_lines": 79,
+      "num_methods": 9,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\ExpiringLRUCacheFactoryImpl.java",
+      "relative_path": "weblogger\\util\\cache\\ExpiringLRUCacheFactoryImpl.java",
+      "num_lines": 73,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\ExpiringLRUCacheImpl.java",
+      "relative_path": "weblogger\\util\\cache\\ExpiringLRUCacheImpl.java",
+      "num_lines": 96,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\LazyExpiringCacheEntry.java",
+      "relative_path": "weblogger\\util\\cache\\LazyExpiringCacheEntry.java",
+      "num_lines": 85,
+      "num_methods": 7,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\LRUCacheFactoryImpl.java",
+      "relative_path": "weblogger\\util\\cache\\LRUCacheFactoryImpl.java",
+      "num_lines": 65,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\util\\cache\\LRUCacheImpl.java",
+      "relative_path": "weblogger\\util\\cache\\LRUCacheImpl.java",
+      "num_lines": 151,
+      "num_methods": 20,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\CmaRollerContext.java",
+      "relative_path": "weblogger\\ui\\core\\CmaRollerContext.java",
+      "num_lines": 44,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\RollerContext.java",
+      "relative_path": "weblogger\\ui\\core\\RollerContext.java",
+      "num_lines": 390,
+      "num_methods": 15,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\RollerLoginSessionManager.java",
+      "relative_path": "weblogger\\ui\\core\\RollerLoginSessionManager.java",
+      "num_lines": 71,
+      "num_methods": 12,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\RollerSession.java",
+      "relative_path": "weblogger\\ui\\core\\RollerSession.java",
+      "num_lines": 193,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\Renderer.java",
+      "relative_path": "weblogger\\ui\\rendering\\Renderer.java",
+      "num_lines": 40,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\RendererFactory.java",
+      "relative_path": "weblogger\\ui\\rendering\\RendererFactory.java",
+      "num_lines": 47,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\RendererManager.java",
+      "relative_path": "weblogger\\ui\\rendering\\RendererManager.java",
+      "num_lines": 98,
+      "num_methods": 5,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\RenderingException.java",
+      "relative_path": "weblogger\\ui\\rendering\\RenderingException.java",
+      "num_lines": 42,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\RequestMapper.java",
+      "relative_path": "weblogger\\ui\\rendering\\RequestMapper.java",
+      "num_lines": 27,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\WeblogRequestMapper.java",
+      "relative_path": "weblogger\\ui\\rendering\\WeblogRequestMapper.java",
+      "num_lines": 468,
+      "num_methods": 15,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\tags\\StringTagSupport.java",
+      "relative_path": "weblogger\\ui\\tags\\StringTagSupport.java",
+      "num_lines": 141,
+      "num_methods": 10,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\tags\\TruncateNicelyTag.java",
+      "relative_path": "weblogger\\ui\\tags\\TruncateNicelyTag.java",
+      "num_lines": 198,
+      "num_methods": 15,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\tags\\WordWrapTag.java",
+      "relative_path": "weblogger\\ui\\tags\\WordWrapTag.java",
+      "num_lines": 248,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\CacheInfo.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\CacheInfo.java",
+      "num_lines": 113,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\CreateUserBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\CreateUserBean.java",
+      "num_lines": 191,
+      "num_methods": 42,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\GlobalCommentManagement.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\GlobalCommentManagement.java",
+      "num_lines": 387,
+      "num_methods": 30,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\GlobalCommentManagementBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\GlobalCommentManagementBean.java",
+      "num_lines": 179,
+      "num_methods": 31,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\GlobalConfig.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\GlobalConfig.java",
+      "num_lines": 322,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\PingTargetBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\PingTargetBean.java",
+      "num_lines": 74,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\PingTargetEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\PingTargetEdit.java",
+      "num_lines": 151,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\PingTargets.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\PingTargets.java",
+      "num_lines": 210,
+      "num_methods": 20,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\UserAdmin.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\UserAdmin.java",
+      "num_lines": 81,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\admin\\UserEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\admin\\UserEdit.java",
+      "num_lines": 300,
+      "num_methods": 20,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\ajax\\CommentDataServlet.java",
+      "relative_path": "weblogger\\ui\\struts2\\ajax\\CommentDataServlet.java",
+      "num_lines": 144,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\ajax\\ThemeDataServlet.java",
+      "relative_path": "weblogger\\ui\\struts2\\ajax\\ThemeDataServlet.java",
+      "num_lines": 105,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\ajax\\UserDataServlet.java",
+      "relative_path": "weblogger\\ui\\struts2\\ajax\\UserDataServlet.java",
+      "num_lines": 128,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\CreateWeblog.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\CreateWeblog.java",
+      "num_lines": 211,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\CreateWeblogBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\CreateWeblogBean.java",
+      "num_lines": 93,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\Install.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\Install.java",
+      "num_lines": 256,
+      "num_methods": 26,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\Login.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\Login.java",
+      "num_lines": 89,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\MainMenu.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\MainMenu.java",
+      "num_lines": 141,
+      "num_methods": 15,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\OAuthAuthorize.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\OAuthAuthorize.java",
+      "num_lines": 102,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\OAuthKeys.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\OAuthKeys.java",
+      "num_lines": 118,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\Profile.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\Profile.java",
+      "num_lines": 191,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\ProfileBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\ProfileBean.java",
+      "num_lines": 158,
+      "num_methods": 36,
+      "num_classes": 3,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\Register.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\Register.java",
+      "num_lines": 470,
+      "num_methods": 30,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\core\\Setup.java",
+      "relative_path": "weblogger\\ui\\struts2\\core\\Setup.java",
+      "num_lines": 148,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\BookmarkBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\BookmarkBean.java",
+      "num_lines": 105,
+      "num_methods": 21,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\BookmarkEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\BookmarkEdit.java",
+      "num_lines": 154,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\Bookmarks.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\Bookmarks.java",
+      "num_lines": 306,
+      "num_methods": 28,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\BookmarksImport.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\BookmarksImport.java",
+      "num_lines": 166,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\Categories.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\Categories.java",
+      "num_lines": 80,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\CategoryBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\CategoryBean.java",
+      "num_lines": 84,
+      "num_methods": 15,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\CategoryEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\CategoryEdit.java",
+      "num_lines": 164,
+      "num_methods": 14,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\CategoryRemove.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\CategoryRemove.java",
+      "num_lines": 179,
+      "num_methods": 20,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\Comments.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\Comments.java",
+      "num_lines": 471,
+      "num_methods": 32,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\CommentsBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\CommentsBean.java",
+      "num_lines": 197,
+      "num_methods": 35,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\Entries.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\Entries.java",
+      "num_lines": 243,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\EntriesBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\EntriesBean.java",
+      "num_lines": 160,
+      "num_methods": 30,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\EntryAddWithMediaFile.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\EntryAddWithMediaFile.java",
+      "num_lines": 166,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\EntryBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\EntryBean.java",
+      "num_lines": 423,
+      "num_methods": 70,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\EntryEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\EntryEdit.java",
+      "num_lines": 526,
+      "num_methods": 33,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\EntryRemove.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\EntryRemove.java",
+      "num_lines": 146,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\FolderBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\FolderBean.java",
+      "num_lines": 57,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\FolderEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\FolderEdit.java",
+      "num_lines": 176,
+      "num_methods": 18,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\Maintenance.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\Maintenance.java",
+      "num_lines": 134,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MediaFileAdd.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MediaFileAdd.java",
+      "num_lines": 334,
+      "num_methods": 31,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MediaFileBase.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MediaFileBase.java",
+      "num_lines": 250,
+      "num_methods": 25,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MediaFileBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MediaFileBean.java",
+      "num_lines": 256,
+      "num_methods": 48,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MediaFileEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MediaFileEdit.java",
+      "num_lines": 221,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MediaFileImageChooser.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MediaFileImageChooser.java",
+      "num_lines": 204,
+      "num_methods": 19,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MediaFileImageDim.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MediaFileImageDim.java",
+      "num_lines": 69,
+      "num_methods": 7,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MediaFileSearchBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MediaFileSearchBean.java",
+      "num_lines": 212,
+      "num_methods": 31,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MediaFileView.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MediaFileView.java",
+      "num_lines": 485,
+      "num_methods": 53,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MemberResign.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MemberResign.java",
+      "num_lines": 82,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\Members.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\Members.java",
+      "num_lines": 181,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\MembersInvite.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\MembersInvite.java",
+      "num_lines": 183,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\Pings.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\Pings.java",
+      "num_lines": 273,
+      "num_methods": 23,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\StylesheetEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\StylesheetEdit.java",
+      "num_lines": 405,
+      "num_methods": 23,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\TemplateEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\TemplateEdit.java",
+      "num_lines": 201,
+      "num_methods": 14,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\TemplateEditBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\TemplateEditBean.java",
+      "num_lines": 241,
+      "num_methods": 50,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\Templates.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\Templates.java",
+      "num_lines": 343,
+      "num_methods": 24,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\ThemeEdit.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\ThemeEdit.java",
+      "num_lines": 293,
+      "num_methods": 25,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\WeblogConfig.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\WeblogConfig.java",
+      "num_lines": 239,
+      "num_methods": 21,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\WeblogConfigBean.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\WeblogConfigBean.java",
+      "num_lines": 322,
+      "num_methods": 79,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\editor\\WeblogRemove.java",
+      "relative_path": "weblogger\\ui\\struts2\\editor\\WeblogRemove.java",
+      "num_lines": 75,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\pagers\\CommentsPager.java",
+      "relative_path": "weblogger\\ui\\struts2\\pagers\\CommentsPager.java",
+      "num_lines": 97,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\pagers\\EntriesPager.java",
+      "relative_path": "weblogger\\ui\\struts2\\pagers\\EntriesPager.java",
+      "num_lines": 97,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\pagers\\MediaFilePager.java",
+      "relative_path": "weblogger\\ui\\struts2\\pagers\\MediaFilePager.java",
+      "num_lines": 81,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\util\\KeyValueObject.java",
+      "relative_path": "weblogger\\ui\\struts2\\util\\KeyValueObject.java",
+      "num_lines": 58,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\util\\UIAction.java",
+      "relative_path": "weblogger\\ui\\struts2\\util\\UIAction.java",
+      "num_lines": 415,
+      "num_methods": 66,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\util\\UIActionInterceptor.java",
+      "relative_path": "weblogger\\ui\\struts2\\util\\UIActionInterceptor.java",
+      "num_lines": 93,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\util\\UIActionPreparable.java",
+      "relative_path": "weblogger\\ui\\struts2\\util\\UIActionPreparable.java",
+      "num_lines": 44,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\util\\UIActionPrepareInterceptor.java",
+      "relative_path": "weblogger\\ui\\struts2\\util\\UIActionPrepareInterceptor.java",
+      "num_lines": 59,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\util\\UISecurityEnforced.java",
+      "relative_path": "weblogger\\ui\\struts2\\util\\UISecurityEnforced.java",
+      "num_lines": 66,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\util\\UISecurityInterceptor.java",
+      "relative_path": "weblogger\\ui\\struts2\\util\\UISecurityInterceptor.java",
+      "num_lines": 127,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\struts2\\util\\UIUtils.java",
+      "relative_path": "weblogger\\ui\\struts2\\util\\UIUtils.java",
+      "num_lines": 81,
+      "num_methods": 9,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\filters\\DeviceResolverRequestFilter.java",
+      "relative_path": "weblogger\\ui\\rendering\\filters\\DeviceResolverRequestFilter.java",
+      "num_lines": 93,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\filters\\RequestMappingFilter.java",
+      "relative_path": "weblogger\\ui\\rendering\\filters\\RequestMappingFilter.java",
+      "num_lines": 118,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\mobile\\MobileDeviceRepository.java",
+      "relative_path": "weblogger\\ui\\rendering\\mobile\\MobileDeviceRepository.java",
+      "num_lines": 110,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\CalendarModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\CalendarModel.java",
+      "num_lines": 121,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\ConfigModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\ConfigModel.java",
+      "num_lines": 150,
+      "num_methods": 26,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\FeedModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\FeedModel.java",
+      "num_lines": 257,
+      "num_methods": 30,
+      "num_classes": 4,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\MenuModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\MenuModel.java",
+      "num_lines": 106,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\MessageModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\MessageModel.java",
+      "num_lines": 71,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\Model.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\Model.java",
+      "num_lines": 42,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\ModelLoader.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\ModelLoader.java",
+      "num_lines": 76,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\PageModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\PageModel.java",
+      "num_lines": 334,
+      "num_methods": 26,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\PlanetModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\PlanetModel.java",
+      "num_lines": 250,
+      "num_methods": 21,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\PreviewPageModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\PreviewPageModel.java",
+      "num_lines": 131,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\PreviewURLModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\PreviewURLModel.java",
+      "num_lines": 81,
+      "num_methods": 5,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\SearchResultsFeedModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\SearchResultsFeedModel.java",
+      "num_lines": 200,
+      "num_methods": 25,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\SearchResultsModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\SearchResultsModel.java",
+      "num_lines": 210,
+      "num_methods": 25,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\SiteModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\SiteModel.java",
+      "num_lines": 593,
+      "num_methods": 35,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\URLModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\URLModel.java",
+      "num_lines": 408,
+      "num_methods": 71,
+      "num_classes": 5,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\model\\UtilitiesModel.java",
+      "relative_path": "weblogger\\ui\\rendering\\model\\UtilitiesModel.java",
+      "num_lines": 349,
+      "num_methods": 46,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\AbstractPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\AbstractPager.java",
+      "num_lines": 123,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\AbstractWeblogEntriesPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\AbstractWeblogEntriesPager.java",
+      "num_lines": 262,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\CommentsPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\CommentsPager.java",
+      "num_lines": 157,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\MediaFilesPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\MediaFilesPager.java",
+      "num_lines": 111,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\Pager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\Pager.java",
+      "num_lines": 63,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\PlanetEntriesPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\PlanetEntriesPager.java",
+      "num_lines": 137,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\SearchResultsFeedPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\SearchResultsFeedPager.java",
+      "num_lines": 129,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\SearchResultsPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\SearchResultsPager.java",
+      "num_lines": 156,
+      "num_methods": 20,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\UsersPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\UsersPager.java",
+      "num_lines": 162,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\WeblogEntriesDayPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\WeblogEntriesDayPager.java",
+      "num_lines": 249,
+      "num_methods": 20,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\WeblogEntriesLatestPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\WeblogEntriesLatestPager.java",
+      "num_lines": 120,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\WeblogEntriesListPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\WeblogEntriesListPager.java",
+      "num_lines": 170,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\WeblogEntriesMonthPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\WeblogEntriesMonthPager.java",
+      "num_lines": 237,
+      "num_methods": 20,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\WeblogEntriesPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\WeblogEntriesPager.java",
+      "num_lines": 93,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\WeblogEntriesPermalinkPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\WeblogEntriesPermalinkPager.java",
+      "num_lines": 179,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\WeblogEntriesPreviewPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\WeblogEntriesPreviewPager.java",
+      "num_lines": 92,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\pagers\\WeblogsPager.java",
+      "relative_path": "weblogger\\ui\\rendering\\pagers\\WeblogsPager.java",
+      "num_lines": 174,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\CommentAuthenticatorServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\CommentAuthenticatorServlet.java",
+      "num_lines": 101,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\CommentServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\CommentServlet.java",
+      "num_lines": 423,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\FeedServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\FeedServlet.java",
+      "num_lines": 346,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\MediaResourceServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\MediaResourceServlet.java",
+      "num_lines": 165,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\PageServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\PageServlet.java",
+      "num_lines": 680,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\PlanetFeedServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\PlanetFeedServlet.java",
+      "num_lines": 294,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\PreviewResourceServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\PreviewResourceServlet.java",
+      "num_lines": 181,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\PreviewServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\PreviewServlet.java",
+      "num_lines": 297,
+      "num_methods": 4,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\ResourceServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\ResourceServlet.java",
+      "num_lines": 182,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\RSDServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\RSDServlet.java",
+      "num_lines": 168,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\SearchServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\SearchServlet.java",
+      "num_lines": 251,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\servlets\\TrackbackServlet.java",
+      "relative_path": "weblogger\\ui\\rendering\\servlets\\TrackbackServlet.java",
+      "num_lines": 259,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\InvalidRequestException.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\InvalidRequestException.java",
+      "num_lines": 39,
+      "num_methods": 3,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\ModDateHeaderUtil.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\ModDateHeaderUtil.java",
+      "num_lines": 167,
+      "num_methods": 5,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\ParsedRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\ParsedRequest.java",
+      "num_lines": 124,
+      "num_methods": 13,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\PlanetRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\PlanetRequest.java",
+      "num_lines": 126,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\RequestParameterParser.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\RequestParameterParser.java",
+      "num_lines": 88,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\RequestPathParser.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\RequestPathParser.java",
+      "num_lines": 119,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogCommentRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogCommentRequest.java",
+      "num_lines": 214,
+      "num_methods": 26,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogEntryCommentForm.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogEntryCommentForm.java",
+      "num_lines": 131,
+      "num_methods": 29,
+      "num_classes": 3,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogFeedRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogFeedRequest.java",
+      "num_lines": 246,
+      "num_methods": 29,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogMediaResourceRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogMediaResourceRequest.java",
+      "num_lines": 114,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogPageRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogPageRequest.java",
+      "num_lines": 181,
+      "num_methods": 45,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogPreviewRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogPreviewRequest.java",
+      "num_lines": 169,
+      "num_methods": 21,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogPreviewResourceRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogPreviewResourceRequest.java",
+      "num_lines": 105,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogRequest.java",
+      "num_lines": 231,
+      "num_methods": 20,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogResourceRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogResourceRequest.java",
+      "num_lines": 106,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogSearchRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogSearchRequest.java",
+      "num_lines": 146,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\WeblogTrackbackRequest.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\WeblogTrackbackRequest.java",
+      "num_lines": 206,
+      "num_methods": 23,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\velocity\\RollerResourceLoader.java",
+      "relative_path": "weblogger\\ui\\rendering\\velocity\\RollerResourceLoader.java",
+      "num_lines": 142,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\velocity\\RollerVelocity.java",
+      "relative_path": "weblogger\\ui\\rendering\\velocity\\RollerVelocity.java",
+      "num_lines": 135,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\velocity\\ThemeResourceLoader.java",
+      "relative_path": "weblogger\\ui\\rendering\\velocity\\ThemeResourceLoader.java",
+      "num_lines": 162,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\velocity\\VelocityRenderer.java",
+      "relative_path": "weblogger\\ui\\rendering\\velocity\\VelocityRenderer.java",
+      "num_lines": 208,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\velocity\\VelocityRendererFactory.java",
+      "relative_path": "weblogger\\ui\\rendering\\velocity\\VelocityRendererFactory.java",
+      "num_lines": 75,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\velocity\\WebappResourceLoader.java",
+      "relative_path": "weblogger\\ui\\rendering\\velocity\\WebappResourceLoader.java",
+      "num_lines": 309,
+      "num_methods": 10,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\cache\\PlanetCache.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\cache\\PlanetCache.java",
+      "num_lines": 230,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\cache\\SaltCache.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\cache\\SaltCache.java",
+      "num_lines": 114,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\cache\\SiteWideCache.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\cache\\SiteWideCache.java",
+      "num_lines": 420,
+      "num_methods": 25,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\cache\\WeblogCacheWarmupJob.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\cache\\WeblogCacheWarmupJob.java",
+      "num_lines": 170,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\cache\\WeblogFeedCache.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\cache\\WeblogFeedCache.java",
+      "num_lines": 200,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\cache\\WeblogPageCache.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\cache\\WeblogPageCache.java",
+      "num_lines": 244,
+      "num_methods": 14,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\mobile\\Device.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\mobile\\Device.java",
+      "num_lines": 55,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\mobile\\DeviceResolver.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\mobile\\DeviceResolver.java",
+      "num_lines": 39,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\mobile\\DeviceType.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\mobile\\DeviceType.java",
+      "num_lines": 46,
+      "num_methods": 1,
+      "num_classes": 0,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\mobile\\DeviceUtils.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\mobile\\DeviceUtils.java",
+      "num_lines": 89,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\mobile\\LiteDevice.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\mobile\\LiteDevice.java",
+      "num_lines": 79,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\mobile\\LiteDeviceResolver.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\mobile\\LiteDeviceResolver.java",
+      "num_lines": 211,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\util\\mobile\\MobileDeviceRepository.java",
+      "relative_path": "weblogger\\ui\\rendering\\util\\mobile\\MobileDeviceRepository.java",
+      "num_lines": 93,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\AkismetCommentValidator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\AkismetCommentValidator.java",
+      "num_lines": 105,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\BannedwordslistCommentValidator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\BannedwordslistCommentValidator.java",
+      "num_lines": 49,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\CommentAuthenticator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\CommentAuthenticator.java",
+      "num_lines": 49,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\CommentAuthenticatorUtils.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\CommentAuthenticatorUtils.java",
+      "num_lines": 46,
+      "num_methods": 2,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\CommentValidationManager.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\CommentValidationManager.java",
+      "num_lines": 80,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\CommentValidator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\CommentValidator.java",
+      "num_lines": 39,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\DefaultCommentAuthenticator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\DefaultCommentAuthenticator.java",
+      "num_lines": 42,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\ExcessLinksCommentValidator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\ExcessLinksCommentValidator.java",
+      "num_lines": 61,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\ExcessSizeCommentValidator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\ExcessSizeCommentValidator.java",
+      "num_lines": 54,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\LdapCommentAuthenticator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\LdapCommentAuthenticator.java",
+      "num_lines": 209,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\MathCommentAuthenticator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\MathCommentAuthenticator.java",
+      "num_lines": 116,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\plugins\\comments\\TrackbackLinkbackCommentValidator.java",
+      "relative_path": "weblogger\\ui\\rendering\\plugins\\comments\\TrackbackLinkbackCommentValidator.java",
+      "num_lines": 76,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\BootstrapFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\BootstrapFilter.java",
+      "num_lines": 93,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\CharEncodingFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\CharEncodingFilter.java",
+      "num_lines": 90,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\CustomOpenIDAuthenticationProcessingFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\CustomOpenIDAuthenticationProcessingFilter.java",
+      "num_lines": 115,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\DebugFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\DebugFilter.java",
+      "num_lines": 80,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\InitFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\InitFilter.java",
+      "num_lines": 144,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\IPBanFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\IPBanFilter.java",
+      "num_lines": 73,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\LoadSaltFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\LoadSaltFilter.java",
+      "num_lines": 59,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\PersistenceSessionFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\PersistenceSessionFilter.java",
+      "num_lines": 80,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\RoleAssignmentFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\RoleAssignmentFilter.java",
+      "num_lines": 90,
+      "num_methods": 8,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\SpringFirewallExceptionFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\SpringFirewallExceptionFilter.java",
+      "num_lines": 72,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\filters\\ValidateSaltFilter.java",
+      "relative_path": "weblogger\\ui\\core\\filters\\ValidateSaltFilter.java",
+      "num_lines": 105,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\plugins\\Summernote.java",
+      "relative_path": "weblogger\\ui\\core\\plugins\\Summernote.java",
+      "num_lines": 46,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\plugins\\TextEditor.java",
+      "relative_path": "weblogger\\ui\\core\\plugins\\TextEditor.java",
+      "num_lines": 46,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\plugins\\UIPluginManager.java",
+      "relative_path": "weblogger\\ui\\core\\plugins\\UIPluginManager.java",
+      "num_lines": 48,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\plugins\\UIPluginManagerImpl.java",
+      "relative_path": "weblogger\\ui\\core\\plugins\\UIPluginManagerImpl.java",
+      "num_lines": 126,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\plugins\\WeblogEntryEditor.java",
+      "relative_path": "weblogger\\ui\\core\\plugins\\WeblogEntryEditor.java",
+      "num_lines": 64,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\security\\AuthoritiesPopulator.java",
+      "relative_path": "weblogger\\ui\\core\\security\\AuthoritiesPopulator.java",
+      "num_lines": 99,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\security\\AutoProvision.java",
+      "relative_path": "weblogger\\ui\\core\\security\\AutoProvision.java",
+      "num_lines": 27,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\security\\BasicUserAutoProvision.java",
+      "relative_path": "weblogger\\ui\\core\\security\\BasicUserAutoProvision.java",
+      "num_lines": 87,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\security\\CustomUserRegistry.java",
+      "relative_path": "weblogger\\ui\\core\\security\\CustomUserRegistry.java",
+      "num_lines": 216,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\security\\RollerRememberMeAuthenticationProvider.java",
+      "relative_path": "weblogger\\ui\\core\\security\\RollerRememberMeAuthenticationProvider.java",
+      "num_lines": 48,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\security\\RollerRememberMeServices.java",
+      "relative_path": "weblogger\\ui\\core\\security\\RollerRememberMeServices.java",
+      "num_lines": 81,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\security\\RollerUserDetails.java",
+      "relative_path": "weblogger\\ui\\core\\security\\RollerUserDetails.java",
+      "num_lines": 42,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\security\\RollerUserDetailsService.java",
+      "relative_path": "weblogger\\ui\\core\\security\\RollerUserDetailsService.java",
+      "num_lines": 107,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\util\\menu\\Menu.java",
+      "relative_path": "weblogger\\ui\\core\\util\\menu\\Menu.java",
+      "num_lines": 47,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\util\\menu\\MenuHelper.java",
+      "relative_path": "weblogger\\ui\\core\\util\\menu\\MenuHelper.java",
+      "num_lines": 457,
+      "num_methods": 12,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\util\\menu\\MenuTab.java",
+      "relative_path": "weblogger\\ui\\core\\util\\menu\\MenuTab.java",
+      "num_lines": 74,
+      "num_methods": 14,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\util\\menu\\MenuTabItem.java",
+      "relative_path": "weblogger\\ui\\core\\util\\menu\\MenuTabItem.java",
+      "num_lines": 57,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\util\\menu\\ParsedMenu.java",
+      "relative_path": "weblogger\\ui\\core\\util\\menu\\ParsedMenu.java",
+      "num_lines": 45,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\util\\menu\\ParsedTab.java",
+      "relative_path": "weblogger\\ui\\core\\util\\menu\\ParsedTab.java",
+      "num_lines": 91,
+      "num_methods": 20,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\util\\menu\\ParsedTabItem.java",
+      "relative_path": "weblogger\\ui\\core\\util\\menu\\ParsedTabItem.java",
+      "num_lines": 96,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\tags\\calendar\\BigWeblogCalendarModel.java",
+      "relative_path": "weblogger\\ui\\core\\tags\\calendar\\BigWeblogCalendarModel.java",
+      "num_lines": 174,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\tags\\calendar\\CalendarModel.java",
+      "relative_path": "weblogger\\ui\\core\\tags\\calendar\\CalendarModel.java",
+      "num_lines": 71,
+      "num_methods": 2,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\tags\\calendar\\CalendarTag.java",
+      "relative_path": "weblogger\\ui\\core\\tags\\calendar\\CalendarTag.java",
+      "num_lines": 378,
+      "num_methods": 31,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\tags\\calendar\\WeblogCalendarModel.java",
+      "relative_path": "weblogger\\ui\\core\\tags\\calendar\\WeblogCalendarModel.java",
+      "num_lines": 328,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\ThemeTemplateWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\ThemeTemplateWrapper.java",
+      "num_lines": 81,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\UserWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\UserWrapper.java",
+      "num_lines": 91,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\WeblogBookmarkFolderWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\WeblogBookmarkFolderWrapper.java",
+      "num_lines": 62,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\WeblogBookmarkWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\WeblogBookmarkWrapper.java",
+      "num_lines": 84,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\WeblogCategoryWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\WeblogCategoryWrapper.java",
+      "num_lines": 92,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\WeblogEntryAttributeWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\WeblogEntryAttributeWrapper.java",
+      "num_lines": 56,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\WeblogEntryCommentWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\WeblogEntryCommentWrapper.java",
+      "num_lines": 184,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\WeblogEntryTagWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\WeblogEntryTagWrapper.java",
+      "num_lines": 64,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\WeblogEntryWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\WeblogEntryWrapper.java",
+      "num_lines": 298,
+      "num_methods": 50,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\wrapper\\WeblogWrapper.java",
+      "relative_path": "weblogger\\pojos\\wrapper\\WeblogWrapper.java",
+      "num_lines": 346,
+      "num_methods": 57,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\planet\\business\\PlanetURLStrategy.java",
+      "relative_path": "weblogger\\planet\\business\\PlanetURLStrategy.java",
+      "num_lines": 106,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\planet\\business\\WebloggerRomeFeedFetcher.java",
+      "relative_path": "weblogger\\planet\\business\\WebloggerRomeFeedFetcher.java",
+      "num_lines": 166,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\planet\\tasks\\RefreshRollerPlanetTask.java",
+      "relative_path": "weblogger\\planet\\tasks\\RefreshRollerPlanetTask.java",
+      "num_lines": 165,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\planet\\tasks\\SyncWebsitesTask.java",
+      "relative_path": "weblogger\\planet\\tasks\\SyncWebsitesTask.java",
+      "num_lines": 261,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\planet\\ui\\PlanetConfig.java",
+      "relative_path": "weblogger\\planet\\ui\\PlanetConfig.java",
+      "num_lines": 205,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\planet\\ui\\PlanetGroups.java",
+      "relative_path": "weblogger\\planet\\ui\\PlanetGroups.java",
+      "num_lines": 113,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\planet\\ui\\PlanetGroupSubs.java",
+      "relative_path": "weblogger\\planet\\ui\\PlanetGroupSubs.java",
+      "num_lines": 345,
+      "num_methods": 24,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\planet\\ui\\PlanetUIAction.java",
+      "relative_path": "weblogger\\planet\\ui\\PlanetUIAction.java",
+      "num_lines": 53,
+      "num_methods": 5,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\runtime\\ConfigDef.java",
+      "relative_path": "weblogger\\config\\runtime\\ConfigDef.java",
+      "num_lines": 91,
+      "num_methods": 13,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\runtime\\DisplayGroup.java",
+      "relative_path": "weblogger\\config\\runtime\\DisplayGroup.java",
+      "num_lines": 91,
+      "num_methods": 15,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\runtime\\PropertyDef.java",
+      "relative_path": "weblogger\\config\\runtime\\PropertyDef.java",
+      "num_lines": 128,
+      "num_methods": 24,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\runtime\\RuntimeConfigDefs.java",
+      "relative_path": "weblogger\\config\\runtime\\RuntimeConfigDefs.java",
+      "num_lines": 67,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\config\\runtime\\RuntimeConfigDefsParser.java",
+      "relative_path": "weblogger\\config\\runtime\\RuntimeConfigDefsParser.java",
+      "num_lines": 124,
+      "num_methods": 6,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAAutoPingManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAAutoPingManagerImpl.java",
+      "num_lines": 133,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPABookmarkManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPABookmarkManagerImpl.java",
+      "num_lines": 305,
+      "num_methods": 19,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAMediaFileManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAMediaFileManagerImpl.java",
+      "num_lines": 909,
+      "num_methods": 35,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAOAuthManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAOAuthManagerImpl.java",
+      "num_lines": 401,
+      "num_methods": 18,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAPersistenceStrategy.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAPersistenceStrategy.java",
+      "num_lines": 358,
+      "num_methods": 23,
+      "num_classes": 3,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAPingQueueManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAPingQueueManagerImpl.java",
+      "num_lines": 123,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAPingTargetManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAPingTargetManagerImpl.java",
+      "num_lines": 157,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAPropertiesManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAPropertiesManagerImpl.java",
+      "num_lines": 202,
+      "num_methods": 11,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAThreadManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAThreadManagerImpl.java",
+      "num_lines": 214,
+      "num_methods": 8,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAUserManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAUserManagerImpl.java",
+      "num_lines": 631,
+      "num_methods": 36,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAWeblogEntryManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAWeblogEntryManagerImpl.java",
+      "num_lines": 1394,
+      "num_methods": 58,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAWebloggerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAWebloggerImpl.java",
+      "num_lines": 121,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAWebloggerModule.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAWebloggerModule.java",
+      "num_lines": 96,
+      "num_methods": 2,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAWeblogManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAWeblogManagerImpl.java",
+      "num_lines": 724,
+      "num_methods": 33,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\pings\\AutoPingManager.java",
+      "relative_path": "weblogger\\business\\pings\\AutoPingManager.java",
+      "num_lines": 134,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\pings\\PingQueueManager.java",
+      "relative_path": "weblogger\\business\\pings\\PingQueueManager.java",
+      "num_lines": 87,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\pings\\PingQueueProcessor.java",
+      "relative_path": "weblogger\\business\\pings\\PingQueueProcessor.java",
+      "num_lines": 185,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\pings\\PingQueueTask.java",
+      "relative_path": "weblogger\\business\\pings\\PingQueueTask.java",
+      "num_lines": 172,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\pings\\PingTargetManager.java",
+      "relative_path": "weblogger\\business\\pings\\PingTargetManager.java",
+      "num_lines": 108,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\pings\\WeblogUpdatePinger.java",
+      "relative_path": "weblogger\\business\\pings\\WeblogUpdatePinger.java",
+      "num_lines": 170,
+      "num_methods": 13,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\PluginManager.java",
+      "relative_path": "weblogger\\business\\plugins\\PluginManager.java",
+      "num_lines": 89,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\PluginManagerImpl.java",
+      "relative_path": "weblogger\\business\\plugins\\PluginManagerImpl.java",
+      "num_lines": 206,
+      "num_methods": 13,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\ContinuousWorkerThread.java",
+      "relative_path": "weblogger\\business\\runnable\\ContinuousWorkerThread.java",
+      "num_lines": 84,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\HitCountProcessingJob.java",
+      "relative_path": "weblogger\\business\\runnable\\HitCountProcessingJob.java",
+      "num_lines": 120,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\Job.java",
+      "relative_path": "weblogger\\business\\runnable\\Job.java",
+      "num_lines": 53,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\ResetHitCountsTask.java",
+      "relative_path": "weblogger\\business\\runnable\\ResetHitCountsTask.java",
+      "num_lines": 167,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\RollerTask.java",
+      "relative_path": "weblogger\\business\\runnable\\RollerTask.java",
+      "num_lines": 172,
+      "num_methods": 12,
+      "num_classes": 4,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\RollerTaskWithLeasing.java",
+      "relative_path": "weblogger\\business\\runnable\\RollerTaskWithLeasing.java",
+      "num_lines": 95,
+      "num_methods": 5,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\ScheduledEntriesTask.java",
+      "relative_path": "weblogger\\business\\runnable\\ScheduledEntriesTask.java",
+      "num_lines": 202,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\TaskRunner.java",
+      "relative_path": "weblogger\\business\\runnable\\TaskRunner.java",
+      "num_lines": 79,
+      "num_methods": 3,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\TaskScheduler.java",
+      "relative_path": "weblogger\\business\\runnable\\TaskScheduler.java",
+      "num_lines": 203,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\ThreadManager.java",
+      "relative_path": "weblogger\\business\\runnable\\ThreadManager.java",
+      "num_lines": 107,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\ThreadManagerImpl.java",
+      "relative_path": "weblogger\\business\\runnable\\ThreadManagerImpl.java",
+      "num_lines": 203,
+      "num_methods": 12,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\runnable\\WorkerThread.java",
+      "relative_path": "weblogger\\business\\runnable\\WorkerThread.java",
+      "num_lines": 96,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\IndexManager.java",
+      "relative_path": "weblogger\\business\\search\\IndexManager.java",
+      "num_lines": 77,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\SearchResultList.java",
+      "relative_path": "weblogger\\business\\search\\SearchResultList.java",
+      "num_lines": 52,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\SearchResultMap.java",
+      "relative_path": "weblogger\\business\\search\\SearchResultMap.java",
+      "num_lines": 52,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\startup\\ClasspathDatabaseScriptProvider.java",
+      "relative_path": "weblogger\\business\\startup\\ClasspathDatabaseScriptProvider.java",
+      "num_lines": 52,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\startup\\DatabaseInstaller.java",
+      "relative_path": "weblogger\\business\\startup\\DatabaseInstaller.java",
+      "num_lines": 923,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\startup\\DatabaseScriptProvider.java",
+      "relative_path": "weblogger\\business\\startup\\DatabaseScriptProvider.java",
+      "num_lines": 35,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\startup\\SQLScriptRunner.java",
+      "relative_path": "weblogger\\business\\startup\\SQLScriptRunner.java",
+      "num_lines": 178,
+      "num_methods": 16,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\startup\\StartupException.java",
+      "relative_path": "weblogger\\business\\startup\\StartupException.java",
+      "num_lines": 70,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\startup\\WebloggerStartup.java",
+      "relative_path": "weblogger\\business\\startup\\WebloggerStartup.java",
+      "num_lines": 209,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\SharedTheme.java",
+      "relative_path": "weblogger\\business\\themes\\SharedTheme.java",
+      "num_lines": 104,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\SharedThemeFromDir.java",
+      "relative_path": "weblogger\\business\\themes\\SharedThemeFromDir.java",
+      "num_lines": 472,
+      "num_methods": 25,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\SharedThemeResourceFromDir.java",
+      "relative_path": "weblogger\\business\\themes\\SharedThemeResourceFromDir.java",
+      "num_lines": 108,
+      "num_methods": 13,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\SharedThemeTemplate.java",
+      "relative_path": "weblogger\\business\\themes\\SharedThemeTemplate.java",
+      "num_lines": 183,
+      "num_methods": 40,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\SharedThemeTemplateRendition.java",
+      "relative_path": "weblogger\\business\\themes\\SharedThemeTemplateRendition.java",
+      "num_lines": 127,
+      "num_methods": 18,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeInitializationException.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeInitializationException.java",
+      "num_lines": 47,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeManager.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeManager.java",
+      "num_lines": 102,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeManagerImpl.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeManagerImpl.java",
+      "num_lines": 440,
+      "num_methods": 14,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeMetadata.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeMetadata.java",
+      "num_lines": 122,
+      "num_methods": 31,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeMetadataParser.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeMetadataParser.java",
+      "num_lines": 244,
+      "num_methods": 4,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeMetadataTemplate.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeMetadataTemplate.java",
+      "num_lines": 114,
+      "num_methods": 26,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeMetadataTemplateRendition.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeMetadataTemplateRendition.java",
+      "num_lines": 54,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeNotFoundException.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeNotFoundException.java",
+      "num_lines": 47,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\ThemeParsingException.java",
+      "relative_path": "weblogger\\business\\themes\\ThemeParsingException.java",
+      "num_lines": 47,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\WeblogCustomTheme.java",
+      "relative_path": "weblogger\\business\\themes\\WeblogCustomTheme.java",
+      "num_lines": 171,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\themes\\WeblogSharedTheme.java",
+      "relative_path": "weblogger\\business\\themes\\WeblogSharedTheme.java",
+      "num_lines": 266,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\AddEntryOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\AddEntryOperation.java",
+      "num_lines": 89,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\DefaultLuceneIndexAccess.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\DefaultLuceneIndexAccess.java",
+      "num_lines": 47,
+      "num_methods": 5,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\FieldConstants.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\FieldConstants.java",
+      "num_lines": 47,
+      "num_methods": 17,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\IndexConsistencyService.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\IndexConsistencyService.java",
+      "num_lines": 27,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\IndexOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\IndexOperation.java",
+      "num_lines": 212,
+      "num_methods": 10,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\IndexOperationScheduler.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\IndexOperationScheduler.java",
+      "num_lines": 34,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\IndexUtil.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\IndexUtil.java",
+      "num_lines": 75,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\LuceneIndexAccess.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\LuceneIndexAccess.java",
+      "num_lines": 17,
+      "num_methods": 0,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\LuceneIndexLifecycleService.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\LuceneIndexLifecycleService.java",
+      "num_lines": 52,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\LuceneIndexManager.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\LuceneIndexManager.java",
+      "num_lines": 252,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\ReadFromIndexOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\ReadFromIndexOperation.java",
+      "num_lines": 48,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\RebuildWebsiteIndexOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\RebuildWebsiteIndexOperation.java",
+      "num_lines": 157,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\ReIndexEntryOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\ReIndexEntryOperation.java",
+      "num_lines": 102,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\RemoveEntryOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\RemoveEntryOperation.java",
+      "num_lines": 92,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\RemoveWebsiteIndexOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\RemoveWebsiteIndexOperation.java",
+      "num_lines": 115,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\SearchOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\SearchOperation.java",
+      "num_lines": 233,
+      "num_methods": 22,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\SearchResultMapper.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\SearchResultMapper.java",
+      "num_lines": 78,
+      "num_methods": 2,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\search\\lucene\\WriteToIndexOperation.java",
+      "relative_path": "weblogger\\business\\search\\lucene\\WriteToIndexOperation.java",
+      "num_lines": 54,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\comment\\AutoformatPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\comment\\AutoformatPlugin.java",
+      "num_lines": 114,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\comment\\HTMLSubsetPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\comment\\HTMLSubsetPlugin.java",
+      "num_lines": 80,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\comment\\LinkMarkupPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\comment\\LinkMarkupPlugin.java",
+      "num_lines": 124,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\comment\\WeblogEntryCommentPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\comment\\WeblogEntryCommentPlugin.java",
+      "num_lines": 59,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\entry\\ConvertLineBreaksPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\entry\\ConvertLineBreaksPlugin.java",
+      "num_lines": 134,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\entry\\EncodePreTagsPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\entry\\EncodePreTagsPlugin.java",
+      "num_lines": 89,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\entry\\ObfuscateEmailPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\entry\\ObfuscateEmailPlugin.java",
+      "num_lines": 70,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\entry\\SmileysPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\entry\\SmileysPlugin.java",
+      "num_lines": 173,
+      "num_methods": 15,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\plugins\\entry\\WeblogEntryPlugin.java",
+      "relative_path": "weblogger\\business\\plugins\\entry\\WeblogEntryPlugin.java",
+      "num_lines": 64,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\AbstractManagerImpl.java",
+      "relative_path": "planet\\business\\AbstractManagerImpl.java",
+      "num_lines": 46,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\BootstrapException.java",
+      "relative_path": "planet\\business\\BootstrapException.java",
+      "num_lines": 38,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\InitializationException.java",
+      "relative_path": "planet\\business\\InitializationException.java",
+      "num_lines": 38,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\Manager.java",
+      "relative_path": "planet\\business\\Manager.java",
+      "num_lines": 47,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\MultiPlanetURLStrategy.java",
+      "relative_path": "planet\\business\\MultiPlanetURLStrategy.java",
+      "num_lines": 158,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\Planet.java",
+      "relative_path": "planet\\business\\Planet.java",
+      "num_lines": 80,
+      "num_methods": 1,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\PlanetManager.java",
+      "relative_path": "planet\\business\\PlanetManager.java",
+      "num_lines": 188,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\PlanetProvider.java",
+      "relative_path": "planet\\business\\PlanetProvider.java",
+      "num_lines": 39,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\PlanetURLStrategy.java",
+      "relative_path": "planet\\business\\PlanetURLStrategy.java",
+      "num_lines": 91,
+      "num_methods": 2,
+      "num_classes": 3,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\config\\PlanetRuntimeConfig.java",
+      "relative_path": "planet\\config\\PlanetRuntimeConfig.java",
+      "num_lines": 154,
+      "num_methods": 10,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\pojos\\Author.java",
+      "relative_path": "planet\\pojos\\Author.java",
+      "num_lines": 47,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\pojos\\Category.java",
+      "relative_path": "planet\\pojos\\Category.java",
+      "num_lines": 37,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\pojos\\Planet.java",
+      "relative_path": "planet\\pojos\\Planet.java",
+      "num_lines": 97,
+      "num_methods": 19,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\pojos\\PlanetGroup.java",
+      "relative_path": "planet\\pojos\\PlanetGroup.java",
+      "num_lines": 188,
+      "num_methods": 35,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\pojos\\StaticTemplate.java",
+      "relative_path": "planet\\pojos\\StaticTemplate.java",
+      "num_lines": 137,
+      "num_methods": 31,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\pojos\\Subscription.java",
+      "relative_path": "planet\\pojos\\Subscription.java",
+      "num_lines": 221,
+      "num_methods": 42,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\pojos\\SubscriptionEntry.java",
+      "relative_path": "planet\\pojos\\SubscriptionEntry.java",
+      "num_lines": 312,
+      "num_methods": 52,
+      "num_classes": 2,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\pojos\\Template.java",
+      "relative_path": "planet\\pojos\\Template.java",
+      "num_lines": 22,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\tasks\\GeneratePlanetTask.java",
+      "relative_path": "planet\\tasks\\GeneratePlanetTask.java",
+      "num_lines": 115,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\tasks\\PlanetTask.java",
+      "relative_path": "planet\\tasks\\PlanetTask.java",
+      "num_lines": 33,
+      "num_methods": 2,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\tasks\\RefreshPlanetTask.java",
+      "relative_path": "planet\\tasks\\RefreshPlanetTask.java",
+      "num_lines": 69,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\tasks\\StaticPlanetModel.java",
+      "relative_path": "planet\\tasks\\StaticPlanetModel.java",
+      "num_lines": 77,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\MailUtil.java",
+      "relative_path": "planet\\util\\MailUtil.java",
+      "num_lines": 327,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\ContentModule.java",
+      "relative_path": "planet\\util\\rome\\ContentModule.java",
+      "num_lines": 30,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\ContentModuleGenerator.java",
+      "relative_path": "planet\\util\\rome\\ContentModuleGenerator.java",
+      "num_lines": 58,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\ContentModuleImpl.java",
+      "relative_path": "planet\\util\\rome\\ContentModuleImpl.java",
+      "num_lines": 47,
+      "num_methods": 7,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\ContentModuleParser.java",
+      "relative_path": "planet\\util\\rome\\ContentModuleParser.java",
+      "num_lines": 50,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\PlanetConverterForRSS091N.java",
+      "relative_path": "planet\\util\\rome\\PlanetConverterForRSS091N.java",
+      "num_lines": 39,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\PlanetConverterForRSS091U.java",
+      "relative_path": "planet\\util\\rome\\PlanetConverterForRSS091U.java",
+      "num_lines": 40,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\PlanetConverterForRSS20.java",
+      "relative_path": "planet\\util\\rome\\PlanetConverterForRSS20.java",
+      "num_lines": 47,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\PlanetRSS091NParser.java",
+      "relative_path": "planet\\util\\rome\\PlanetRSS091NParser.java",
+      "num_lines": 48,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\util\\rome\\PlanetRSS091UParser.java",
+      "relative_path": "planet\\util\\rome\\PlanetRSS091UParser.java",
+      "num_lines": 48,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\fetcher\\FeedFetcher.java",
+      "relative_path": "planet\\business\\fetcher\\FeedFetcher.java",
+      "num_lines": 73,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\fetcher\\FetcherException.java",
+      "relative_path": "planet\\business\\fetcher\\FetcherException.java",
+      "num_lines": 88,
+      "num_methods": 6,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\fetcher\\RomeFeedFetcher.java",
+      "relative_path": "planet\\business\\fetcher\\RomeFeedFetcher.java",
+      "num_lines": 239,
+      "num_methods": 9,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\jpa\\JPAPlanetImpl.java",
+      "relative_path": "planet\\business\\jpa\\JPAPlanetImpl.java",
+      "num_lines": 140,
+      "num_methods": 16,
+      "num_classes": 2,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\jpa\\JPAPlanetManagerImpl.java",
+      "relative_path": "planet\\business\\jpa\\JPAPlanetManagerImpl.java",
+      "num_lines": 369,
+      "num_methods": 34,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\updater\\FeedUpdater.java",
+      "relative_path": "planet\\business\\updater\\FeedUpdater.java",
+      "num_lines": 66,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\updater\\SingleThreadedFeedUpdater.java",
+      "relative_path": "planet\\business\\updater\\SingleThreadedFeedUpdater.java",
+      "num_lines": 238,
+      "num_methods": 8,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\planet\\business\\updater\\UpdaterException.java",
+      "relative_path": "planet\\business\\updater\\UpdaterException.java",
+      "num_lines": 38,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    }
+  ]
+}

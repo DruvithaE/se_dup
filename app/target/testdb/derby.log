@@ -1,0 +1,14 @@
+Tue Mar 10 11:53:12 IST 2026 : Apache Derby Network Server - 10.11.1.1 - (1616546) started and ready to accept connections on port 4224
+----------------------------------------------------------------
+Tue Mar 10 11:53:14 IST 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.11.1.1 - (1616546): instance a816c00e-019c-d669-ed2b-0000453c4aad 
+on database directory /home/user/project-1-team-22/app/target/testdb/rollerdb with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@55054057 
+Loaded from file:/home/user/.m2/repository/org/apache/derby/derby/10.11.1.1/derby-10.11.1.1.jar
+java.vendor=Ubuntu
+java.runtime.version=11.0.30+7-post-Ubuntu-1ubuntu122.04
+user.dir=/home/user/project-1-team-22/app
+os.name=Linux
+os.arch=amd64
+os.version=6.8.0-101-generic
+derby.system.home=./target/testdb
+Database Class Loader started - derby.database.classpath=''

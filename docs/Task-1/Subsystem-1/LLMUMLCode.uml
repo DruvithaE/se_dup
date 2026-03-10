@@ -1,0 +1,73 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Weblog {
+  - id: String
+  - handle: String
+  - name: String
+  - theme: String
+}
+
+class WeblogEntry {
+  - id: String
+  - title: String
+  - text: String
+  - pubTime: Date
+}
+
+class WeblogEntryComment {
+  - id: String
+  - content: String
+  - approved: Boolean
+}
+
+interface WeblogManager {
+  + getWeblog(handle: String): Weblog
+  + saveWeblog(weblog: Weblog)
+}
+
+interface WeblogEntryManager {
+  + getEntries(weblog: Weblog): List<WeblogEntry>
+  + saveEntry(entry: WeblogEntry)
+}
+
+interface CommentManager {
+  + getComments(entry: WeblogEntry): List<WeblogEntryComment>
+  + saveComment(comment: WeblogEntryComment)
+}
+
+class RenderingManager {
+  + render(model: PageModel)
+}
+
+interface Renderer {
+  + render(model: PageModel)
+}
+
+class VelocityRenderer {
+  + render(model: PageModel)
+}
+
+abstract class PageModel {
+  - requestData: Map
+}
+
+class WeblogPageModel {
+  - weblog: Weblog
+  - entries: List<WeblogEntry>
+}
+
+Weblog "1" o-- "*" WeblogEntry
+WeblogEntry "1" o-- "*" WeblogEntryComment
+
+WeblogManager ..> Weblog
+WeblogEntryManager ..> WeblogEntry
+CommentManager ..> WeblogEntryComment
+
+RenderingManager --> Renderer
+Renderer <|-- VelocityRenderer
+
+PageModel <|-- WeblogPageModel
+WeblogPageModel --> Weblog
+WeblogPageModel --> WeblogEntry
+@enduml

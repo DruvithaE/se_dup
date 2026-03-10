@@ -1,0 +1,59 @@
+{
+  "scan_number": 1,
+  "timestamp": "20260209_193402",
+  "scan_mode": "SAMPLED (5 files)",
+  "total_files_in_repo": 506,
+  "total_files_scanned": 5,
+  "files": [
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\InitializationException.java",
+      "relative_path": "weblogger\\business\\InitializationException.java",
+      "num_lines": 38,
+      "num_methods": 3,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\rendering\\RenderingException.java",
+      "relative_path": "weblogger\\ui\\rendering\\RenderingException.java",
+      "num_lines": 42,
+      "num_methods": 4,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\ui\\core\\tags\\calendar\\WeblogCalendarModel.java",
+      "relative_path": "weblogger\\ui\\core\\tags\\calendar\\WeblogCalendarModel.java",
+      "num_lines": 328,
+      "num_methods": 29,
+      "num_classes": 1,
+      "potential_issues": [
+        "Many methods (>20)"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\business\\jpa\\JPAWeblogEntryManagerImpl.java",
+      "relative_path": "weblogger\\business\\jpa\\JPAWeblogEntryManagerImpl.java",
+      "num_lines": 1394,
+      "num_methods": 58,
+      "num_classes": 1,
+      "potential_issues": [
+        "Large file (>500 lines)",
+        "Many methods (>20)"
+      ],
+      "priority": "High"
+    },
+    {
+      "file_path": "app\\src\\main\\java\\org\\apache\\roller\\weblogger\\pojos\\ThemeResource.java",
+      "relative_path": "weblogger\\pojos\\ThemeResource.java",
+      "num_lines": 34,
+      "num_methods": 1,
+      "num_classes": 1,
+      "potential_issues": [],
+      "priority": "Low"
+    }
+  ]
+}
